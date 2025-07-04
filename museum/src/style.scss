@@ -1,0 +1,35 @@
+:root {
+  --accent: #710707;
+  --accent-active: #9d8665;
+  --bg: #030303;
+  --transition: all 0.5s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+li, button {
+  line-height: 0;
+}
+
+li {
+  list-style: none;
+}
+
+button {
+  all: unset;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
