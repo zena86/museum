@@ -33,3 +33,40 @@ button {
   max-width: 1440px;
   margin: 0 auto;
 }
+
+.dark {
+  background-color: var(--bg);
+}
+
+.dark .section-title {
+  color: #fff;
+}
+
+.section-title {
+  font-family: "Forum", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  letter-spacing: 5px;
+  color: var(--accent-active);
+}
+
+.btn {
+  display: inline-block;
+  border-radius: 5px;
+  padding: 20px 30px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #fff;
+
+  &.primary {
+    background-color: var(--accent);
+    transition: var(--transition);
+
+    &:hover {
+      background-color: var(--accent-active);
+    }
+  }
+}

@@ -1,0 +1,112 @@
+.welcom__content {
+  position: relative;
+  padding-bottom: 60px;
+}
+.welcom__inner {
+  background-image: url("assets/img/welcome.jpg");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  min-height: 750px;
+  padding: 150px 0;
+}
+.welcom__info {
+  max-width: 593px;
+}
+.welcom__title {
+  margin-bottom: 25px;
+}
+.welcom__text {
+  margin-bottom: 75px;
+  font-family: "Roboto", sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #fff;
+}
+.welcom__link {
+  display: inline-block;
+  border-radius: 5px;
+  padding: 20px 30px;
+  background-color: var(--accent);
+  font-family: "Roboto", sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #fff;
+  transition: var(--transition);
+}
+.welcom__link:hover {
+  background-color: var(--accent-active);
+}
+
+.welcome-pagination {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 600px;
+  height: 120px;
+  background-color: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-pagination__body {
+  display: flex;
+  align-items: center;
+}
+
+.welcome-pagination__num {
+  margin-right: 55px;
+}
+.welcome-pagination__num span {
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.welcome-pagination__bullets {
+  display: flex;
+  margin-right: 60px;
+}
+.welcome-pagination__bullets li {
+  margin-right: 25px;
+}
+.welcome-pagination__bullets li:last-child {
+  margin-right: 0;
+}
+.welcome-pagination__bullets li > button {
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+}
+.welcome-pagination__bullets li > button.active {
+  background-color: var(--accent-active);
+}
+
+.slider-arrow {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  transition: var(--transition);
+}
+.slider-arrow:hover {
+  background-color: var(--accent-active);
+}
+.slider-arrow.right {
+  margin-left: 20px;
+}
+.slider-arrow::before {
+  content: "";
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 8px;
+  background: url("assets/svg/arrow.svg") no-repeat center center;
+}
+.slider-arrow.right::before {
+  transform: translate(-50%, -50%) rotate(180deg);
+}
