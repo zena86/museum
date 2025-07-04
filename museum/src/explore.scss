@@ -1,0 +1,44 @@
+.explore {
+
+  &__body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  &__descr {
+    max-width: 660px;
+  }
+
+  &__title {
+    margin-bottom: 103px;
+  }
+
+  &__text {
+    margin-bottom: 25px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 22px;
+    font-weight: 300;
+    color: #fff;
+
+    span {
+      color: var(--accent-active);
+    }
+  }
+
+  &__pic {
+    position: relative;
+
+    & .top {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    & .line {
+      position: absolute;
+      top: 0;
+      left: 59%;
+    }
+  }
+}
