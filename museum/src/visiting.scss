@@ -1,0 +1,75 @@
+.visiting {
+  padding: 75px 0;
+
+  &__title {
+    margin-bottom: 100px;
+  }
+
+  &__body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 75px 60px;
+  }
+
+  &__card {
+    transition: var(--transition);
+  }
+}
+
+.card {
+    display: block;
+    min-width: 0;
+    width: 440px;
+    height: 424px;
+    color: #000;
+
+    &:hover {
+
+      .card__title::after {
+        transition: var(--transition);
+        width: 100%;
+      }
+    }
+
+    &__img {
+      width: 440px;
+      height: 285px;
+      margin-bottom: 25px;
+    }
+
+    &__title {
+      position: relative;
+      font-family: "Forum", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 32px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        right: 0;
+        width: 300px;
+        height: 2px;
+        background-color: var(--accent);
+        transition: var(--transition);
+      }
+    }
+
+    &__subtitle {
+      font-family: 'Roboto', sans-serif;
+      font-size: 22px;
+      font-weight: 100;
+      margin-bottom: 10px;
+    }
+
+    &__text {
+      font-family: 'Roboto', sans-serif;
+      font-size: 18px;
+      font-weight: 100;
+    }
+}

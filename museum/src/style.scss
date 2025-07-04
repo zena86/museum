@@ -48,7 +48,22 @@ button {
   font-style: normal;
   font-size: 80px;
   letter-spacing: 5px;
+  text-transform: uppercase;
   color: var(--accent-active);
+}
+
+.underline-title {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -25px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: var(--accent);
+  }
 }
 
 .btn {
