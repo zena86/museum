@@ -1,0 +1,38 @@
+.gallery {
+  padding-bottom: 0;
+
+  &__title {
+    margin-bottom: 75px;
+  }
+
+  & .picture-container {
+    height: 1960px;
+    overflow-y: hidden;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 360px;
+      bottom: 0;
+      left: 0;
+      background: linear-gradient(to top, #000, transparent);
+    }
+
+    &  .picture-inner-container {
+      column-count: 3;
+      gap: 36px;
+
+      & .down {
+        padding-top: 50px;
+      }
+
+      & img {
+        max-width: 456px;
+        display: block;
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
