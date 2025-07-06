@@ -1,0 +1,154 @@
+.video {
+
+  &__body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 75px;
+  }
+
+  &__text {
+    max-width: 720px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 22px;
+    font-weight: 300;
+    color: #000;
+  }
+
+  &__big {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  &__controlls {
+    height: 85px;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0 30px;
+
+    & button {
+      position: relative;
+
+      &.start {
+        width: 23px;
+        height: 31px;
+      }
+
+      &.volume {
+        width: 38px;
+        height: 31px;
+      }
+
+      &.fullscreen {
+        width: 35px;
+        height: 35px;
+      }
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      &.start::before {
+        width: 23px;
+        height: 31px;
+        background: url('assets/svg/start.svg') no-repeat center center;
+      }
+
+      &.volume::before {
+        width: 38px;
+        height: 31px;
+        background: url('assets/svg/volume.svg') no-repeat center center;
+      }
+
+      &.fullscreen::before {
+        width: 35px;
+        height: 35px;
+        background: url('assets/svg/fullscreen.svg') no-repeat center center;
+      }
+    }
+  }
+
+  &__progress {
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) 40%, var(--gray) 40%, var(--gray) 100%);
+    height: 8px;
+    outline: none;
+    transition: var(--transition);
+    -webkit-appearance: none;
+
+    &.long {
+      width: 929px;
+    }
+
+    &.short {
+      width: 155px;
+    }
+  }
+
+  &__progress::-webkit-slider-thumb {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    -webkit-appearance: none;
+    cursor: ew-resize;
+    background: #fff;
+  }
+
+  &__gallery {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+
+  &__pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__bullets {
+    display: flex;
+
+    & li {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--inactive);
+      margin: 0 10px;
+
+      &.active {
+        background-color: var(--bullet);
+      }
+    }
+  }
+
+  &__arrow {
+    position: relative;
+    margin: 0 10px;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 30px;
+      height: 8px;
+      background: url('assets/svg/сhevron.svg') no-repeat center center;
+    }
+
+    &.right::before {
+      transform: translate(-50%, -50%) rotate(180deg);
+    }
+  }
+}
