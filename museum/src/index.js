@@ -5,5 +5,7 @@ import './visiting.scss';
 import './explore.scss';
 import './video.scss';
 import './gallery.scss';
+import './tickets.scss';
 
-import './progress.js'
+import './progress.js';
+import './amount.js';

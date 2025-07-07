@@ -1,0 +1,164 @@
+.tickets {
+
+  &__body {
+    display: flex;
+  }
+
+  &__panel {
+    padding-left: 60px;
+    flex-grow: 1;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    margin-bottom: 103px;
+  }
+
+  &__subtitle {
+    text-align: right;
+    font-family: 'Roboto', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+
+    &.type {
+      margin-bottom: 50px;
+    }
+
+    &.amount {
+      margin-bottom: 25px;
+    }
+
+    &.total {
+      margin-bottom: 60px;
+    }
+  }
+}
+
+.box {
+  display: block;
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 25px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.box input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkmark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  height: 17px;
+  width: 17px;
+  background-color: #fff;
+  border-radius: 50%;
+  border: 2px solid #000;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.box input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.box .checkmark:after {
+  top: 3px;
+	left: 3px;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #000;
+}
+
+.amount-section {
+  margin-bottom: 10px;
+
+  &:last-of-type {
+    margin-bottom: 50px;
+  }
+}
+
+.amount-title {
+  display: block;
+  margin-bottom: 15px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  text-align: left;
+}
+
+.amount-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 150px;
+  height: 50px;
+  border: 3px solid #000;
+
+  & button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    flex-basis: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.number {
+  all: unset;
+  text-align: center;
+  padding-left: 15px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.btn-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.buy-btn {
+  width: 175px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  border-radius: 2px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  color: #fff;
+  text-transform: capitalize;
+  transition: var(--transition);
+  &:hover {
+    background-color: var(--accent-active);
+    color: #000;
+  }
+}
