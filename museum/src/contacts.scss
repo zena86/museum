@@ -1,0 +1,35 @@
+.contacts {
+
+  &__title {
+    margin-bottom: 103px;
+  }
+
+  &__body {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__subtitle {
+    margin-bottom: 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+  }
+
+  &__list {
+    margin-bottom: 10px;
+
+    & li {
+      line-height: normal;
+      margin-bottom: 25px;
+      text-transform: lowercase;
+      font-family: 'Roboto', sans-serif;
+      font-size: 22px;
+      font-weight: 300;
+
+      & a {
+        color: #000;
+      }
+    }
+  }
+}
