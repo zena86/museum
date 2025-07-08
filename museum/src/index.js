@@ -8,6 +8,9 @@ import './gallery.scss';
 import './tickets.scss';
 import './parallax.scss';
 import './contacts.scss';
+import './footer.scss';
+
+import './logo.scss';
 
 import './progress.js';
 import './amount.js';
