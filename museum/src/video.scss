@@ -133,22 +133,29 @@
   }
 
   &__arrow {
+    width: 30px;
+    height: 30px;
     position: relative;
-    margin: 0 10px;
 
-    &::before {
-      content: '';
+    & svg {
+      fill: var(--inactive);
+      transition: var(--transition);
       position: absolute;
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 30px;
-      height: 8px;
-      background: url('assets/svg/сhevron.svg') no-repeat center center;
     }
 
-    &.right::before {
-      transform: translate(-50%, -50%) rotate(180deg);
+    &.right {
+      & svg {
+        transform: translate(-50%, -50%) rotate(180deg);
+      }
+    }
+
+    &:hover {
+      & svg {
+        fill: var(--accent-active);
+      }
     }
   }
 }

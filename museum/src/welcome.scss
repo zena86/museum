@@ -83,31 +83,30 @@
 }
 
 .slider-arrow {
-  position: relative;
   width: 40px;
   height: 40px;
-  transition: var(--transition);
+  position: relative;
 
-  &:hover {
-    background-color: var(--accent-active);
-  }
-
-  &.right {
-    margin-left: 20px;
-  }
-
-  &::before {
-    content: '';
+  & svg {
+    fill: #fff;
+    transition: var(--transition);
     position: absolute;
     top: 55%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 30px;
-    height: 8px;
-    background: url('assets/svg/arrow.svg') no-repeat center center;
   }
 
-  &.right::before {
-    transform: translate(-50%, -50%) rotate(180deg);
+  &.right {
+    margin-left: 20px;
+
+    & svg {
+      transform: translate(-50%, -50%) rotate(180deg);
+    }
+  }
+
+  &:hover {
+    & > svg {
+      fill: var(--accent-active);
+    }
   }
 }
