@@ -125,9 +125,21 @@
       border-radius: 50%;
       background-color: var(--inactive);
       margin: 0 10px;
+      transition: var(--transition);
 
       &.active {
         background-color: var(--bullet);
+
+        &:hover {
+          cursor: default;
+          background-color: var(--bullet);
+        }
+      }
+
+      &:hover {
+        cursor: pointer;
+        transition: var(--transition);
+        background-color: var(--accent);
       }
     }
   }
