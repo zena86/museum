@@ -24,5 +24,9 @@
     &:hover {
       color: var(--accent-active);
     }
+
+    &:active {
+      color: var(--gold-active);
+    }
   }
 }
