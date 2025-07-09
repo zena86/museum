@@ -2,7 +2,7 @@
     cursor: pointer;
     transition: var(--transition);
 
-    & span {
+    &__title {
       display: block;
       padding-left: 75px;
       text-transform: uppercase;
