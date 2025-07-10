@@ -44,7 +44,7 @@ button {
 }
 
 .section {
-  padding: 75px 0;
+  padding: 76px 0;
 }
 
 .dark {
@@ -71,7 +71,7 @@ button {
   &::after {
     content: "";
     position: absolute;
-    bottom: -25px;
+    bottom: -29px;
     left: 0;
     right: 0;
     height: 3px;
@@ -82,9 +82,9 @@ button {
 .btn {
   display: inline-block;
   border-radius: 5px;
-  padding: 20px 30px;
+  padding: 24px 66px;
   font-family: 'Roboto', sans-serif;
-  font-size: 28px;
+  font-size: 22px;
   font-weight: 300;
   letter-spacing: 2px;
   color: #fff;

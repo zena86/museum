@@ -1,7 +1,7 @@
 .visiting {
 
   &__title {
-    margin-bottom: 100px;
+    margin-bottom: 103px;
   }
 
   &__body {
@@ -33,7 +33,7 @@
     &__img {
       width: 440px;
       height: 285px;
-      margin-bottom: 25px;
+      margin-bottom: 22px;
     }
 
     &__title {
@@ -49,7 +49,7 @@
       &::after {
         content: "";
         position: absolute;
-        bottom: -10px;
+        bottom: -12px;
         left: 0;
         right: 0;
         width: 300px;

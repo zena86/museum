@@ -11,7 +11,7 @@
   }
 
   &__title {
-    margin-bottom: 103px;
+    margin-bottom: 107px;
   }
 
   &__text {
@@ -19,6 +19,7 @@
     font-family: 'Roboto', sans-serif;
     font-size: 22px;
     font-weight: 300;
+    line-height: 38px;
     color: #fff;
 
     span {
@@ -28,6 +29,8 @@
 
   &__pic {
     position: relative;
+    margin-top: 15px;
+    margin-bottom: -5px;
 
     & .top {
       position: absolute;
@@ -38,7 +41,7 @@
     & .line {
       position: absolute;
       top: 0;
-      left: 59%;
+      left: 58.5%;
     }
   }
 }

@@ -1,4 +1,5 @@
 .contacts {
+  margin-bottom: -3px;
 
   &__title {
     margin-bottom: 103px;
@@ -22,10 +23,13 @@
     & li {
       line-height: normal;
       margin-bottom: 25px;
-      text-transform: lowercase;
       font-family: 'Roboto', sans-serif;
       font-size: 22px;
       font-weight: 300;
+
+      & span {
+        text-transform: lowercase;
+      }
 
       & a {
         color: #000;

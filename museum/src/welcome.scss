@@ -2,7 +2,7 @@
 
   &__content {
     position: relative;
-    padding-bottom: 60px;
+    padding-bottom: 59px;
   }
 
   &__inner {
@@ -40,7 +40,7 @@
   background-color: var(--bg);
   display: flex;
   align-items: center;
-  justify-content: center;
+  padding-left: 75px;
 
   &__body {
     display: flex;
@@ -48,19 +48,22 @@
   }
 
   &__num {
-    margin-right: 55px;
+    display: flex;
+    margin-right: 45px;
 
     span {
       font-family: 'Roboto', sans-serif;
       font-size: 22px;
       font-weight: 400;
       color: #fff;
+      display: block;
+      margin-right: 10px;
     }
   }
 
   &__bullets {
     display: flex;
-    margin-right: 60px;
+    margin-right: 55px;
 
     li {
       margin-right: 25px;
@@ -109,7 +112,7 @@
   }
 
   &.right {
-    margin-left: 20px;
+    margin-left: 7px;
 
     & svg {
       transform: translate(-50%, -50%) rotate(180deg);
