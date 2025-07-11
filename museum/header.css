@@ -1,0 +1,40 @@
+.header {
+  padding: 62px 0;
+}
+.header__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__logo {
+  cursor: pointer;
+  transition: var(--transition);
+}
+.header__logo span {
+  display: block;
+  padding-left: 75px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 28px;
+  font-weight: 400;
+  background-image: url("assets/svg/logo.svg");
+  background-repeat: no-repeat;
+  color: #fff;
+  transition: var(--transition);
+}
+.header__menu {
+  display: flex;
+}
+.header__menu li a {
+  display: block;
+  margin-left: 55px;
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 100;
+  letter-spacing: 2px;
+  color: #fff;
+  transition: var(--transition);
+}
+.header__menu li a:hover {
+  color: var(--accent-active);
+}
