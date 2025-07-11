@@ -2,12 +2,21 @@
 
   &__title {
     margin-bottom: 103px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 75px;
+    }
   }
 
   &__body {
     display: flex;
     flex-wrap: wrap;
     gap: 75px 60px;
+    justify-content: center;
+
+    @media(max-width: 1024px) {
+      gap: 60px 108px;
+    }
   }
 
   &__card {
@@ -22,6 +31,11 @@
     height: 424px;
     color: #000;
 
+    @media(max-width: 1024px) {
+      width: 330px;
+      height: 345px;
+    }
+
     &:hover {
 
       .card__title::after {
@@ -34,6 +48,11 @@
       width: 440px;
       height: 285px;
       margin-bottom: 22px;
+
+      @media(max-width: 1024px) {
+        width: 330px;
+        height: 215px;
+      }
     }
 
     &__title {
@@ -46,6 +65,12 @@
       text-transform: uppercase;
       margin-bottom: 22px;
 
+      @media(max-width: 1024px) {
+        font-size: 28px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+      }
+
       &::after {
         content: "";
         position: absolute;
@@ -56,6 +81,10 @@
         height: 2px;
         background-color: var(--accent);
         transition: var(--transition);
+
+        @media(max-width: 1024px) {
+          width: 150px;
+        }
       }
     }
 
@@ -64,11 +93,19 @@
       font-size: 22px;
       font-weight: 100;
       margin-bottom: 10px;
+
+      @media(max-width: 1024px) {
+        font-size: 20px;
+      }
     }
 
     &__text {
       font-family: 'Roboto', sans-serif;
       font-size: 18px;
       font-weight: 100;
+
+      @media(max-width: 1024px) {
+        font-size: 16px;
+      }
     }
 }

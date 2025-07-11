@@ -41,10 +41,18 @@ button {
 .container {
   max-width: 1440px;
   margin: 0 auto;
+
+  @media(max-width: 1460px) {
+    padding: 0 20px;
+  }
 }
 
 .section {
   padding: 76px 0;
+
+  @media(max-width: 1024px) {
+    padding: 53px 0;
+  }
 }
 
 .dark {
@@ -63,6 +71,11 @@ button {
   letter-spacing: 5px;
   text-transform: uppercase;
   color: var(--accent-active);
+
+  @media(max-width: 1024px) {
+    font-size: 50px;
+    line-height: 90px;
+  }
 }
 
 .underline-title {
@@ -76,6 +89,10 @@ button {
     right: 0;
     height: 3px;
     background-color: var(--accent);
+
+    @media(max-width: 1024px) {
+      top: 102px;
+    }
   }
 }
 
@@ -88,6 +105,12 @@ button {
   font-weight: 300;
   letter-spacing: 2px;
   color: #fff;
+
+  @media(max-width: 1024px) {
+    border-radius: 10px;
+    padding: 18px 45px;
+    font-size: 20px;
+  }
 
   &.primary {
     background-color: var(--accent);
