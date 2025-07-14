@@ -47,6 +47,34 @@ button {
   }
 }
 
+.mob-hide {
+
+  @media(max-width: 1024px) {
+    display: none;
+  }
+}
+
+.pic {
+  position: relative;
+
+  & img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.ellipsis {
+  display: block;
+  white-space: nowrap;         /* Не переносить текст */
+  overflow: hidden;            /* Скрыть всё, что выходит за границу */
+  text-overflow: ellipsis;     /* Добавить троеточие */
+  width: 20vw;                /* Ширина обязательна */
+}
+
 .section {
   padding: 76px 0;
 

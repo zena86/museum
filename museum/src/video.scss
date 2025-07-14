@@ -6,6 +6,10 @@
     align-items: center;
     justify-content: space-between;
     margin-bottom: 75px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 32px;
+    }
   }
 
   &__text {
@@ -24,8 +28,62 @@
     margin-bottom: 40px;
   }
 
+  &__wrap {
+    position: relative;
+    width: 100%;
+
+    .pic {
+      max-width: 1440px;
+      max-height: 650px;
+      padding: 22.5% 0;
+
+      @media(max-width: 1024px) {
+        max-height: 444px;
+        height: 444px;
+      }
+    }
+
+    & button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      & svg {
+        position: relative;
+        transition: var(--transition);
+        fill: #fff;
+        z-index: 10;
+
+        @media(max-width: 1024px) {
+          transform: scale(0.7);
+        }
+      }
+    }
+
+    & button:hover {
+      & svg {
+        transition: var(--transition);
+        fill: var(--accent-active);
+      }
+    }
+  }
+
   &__box {
     position: relative;
+    width: 100%;
+
+    & .pic {
+      max-width: 452px;
+      width: 100%;
+      padding: 27.89% 0;
+
+      @media(max-width: 1024px) {
+        padding: auto;
+        width: 300px;
+        height: 170px;
+      }
+    }
 
     & img {
       display: block;
@@ -64,14 +122,20 @@
     position: absolute;
     top: 15px;
     left: 10px;
-    min-width: 406px;
+    max-width: 90%;
     justify-content: space-between;
+
+    @media(max-width: 1024px) {
+      top: 10px;
+      max-width: 85%;
+    }
   }
 
   &__pic {
     position: relative;
     width: 40px;
     height: 40px;
+    min-width: 40px;
 
     & img {
       position: absolute;
@@ -82,7 +146,7 @@
     }
   }
 
-  &__text {
+  &__txt {
     font-family: 'Roboto', sans-serif;
     font-size: 18px;
     font-weight: 400;
@@ -107,12 +171,18 @@
 
   &__controlls {
     height: 85px;
-    width: 100%;
     background-color: #000;
     display: flex;
     align-items: center;
     gap: 50px;
     padding: 0 30px;
+    width: 100%;
+
+    @media(max-width: 1024px) {
+      height: 60px;
+      gap: 31px;
+      padding: 0 36px 0 40px;
+    }
 
     & button {
 
@@ -123,10 +193,17 @@
         }
 
         &:hover {
-
           & svg {
             transition: var(--transition);
             fill: var(--accent-active);
+          }
+        }
+      }
+
+      &.volume, &.fullscreen {
+        & svg {
+          @media(max-width: 1024px) {
+            transform: scale(0.7);
           }
         }
       }
@@ -140,8 +217,14 @@
     transition: var(--transition);
     -webkit-appearance: none;
 
+    @media(max-width: 1024px) {
+      height: 5px;
+    }
+
     &.long {
-      width: 929px;
+      flex-grow: 1;
+      max-width: 929px;
+      width: 100%;
     }
 
     &.short {
@@ -156,12 +239,18 @@
     -webkit-appearance: none;
     cursor: ew-resize;
     background: #fff;
+
+    @media(max-width: 1024px) {
+      width: 13px;
+      height: 13px;
+    }
   }
 
   &__gallery {
     display: flex;
     justify-content: space-between;
     margin-bottom: 30px;
+    gap: 42px;
   }
 
   &__pagination {
