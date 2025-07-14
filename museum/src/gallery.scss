@@ -3,12 +3,20 @@
 
   &__title {
     margin-bottom: 75px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 51px;
+    }
   }
 
   & .picture-container {
     height: 1960px;
     overflow-y: hidden;
     position: relative;
+
+    @media(max-width: 1460px) {
+      height: 170vh;
+    }
 
     &::after {
       content: '';
@@ -30,6 +38,8 @@
 
       & img {
         max-width: 456px;
+        width: 100%;
+        height: auto;
         display: block;
         margin-bottom: 24px;
       }
