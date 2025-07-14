@@ -72,7 +72,7 @@ button {
   white-space: nowrap;         /* Не переносить текст */
   overflow: hidden;            /* Скрыть всё, что выходит за границу */
   text-overflow: ellipsis;     /* Добавить троеточие */
-  width: 20vw;                /* Ширина обязательна */
+  width: 100px;                /* Ширина обязательна */
 }
 
 .section {

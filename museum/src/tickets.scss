@@ -3,11 +3,19 @@
   &__body {
     display: flex;
     margin-bottom: -5px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 0;
+    }
   }
 
   &__panel {
     padding-left: 60px;
     flex-grow: 1;
+
+    @media(max-width: 1024px) {
+      padding-left: 80px;
+    }
   }
 
   &__top {
@@ -17,6 +25,22 @@
 
   &__title {
     margin-bottom: 104px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 75px;
+    }
+  }
+
+  &__pic {
+    width: 100%;
+    max-width: 720px;
+    padding: 19.1% 0;
+
+    @media(max-width: 1024px) {
+      max-width: 700px;
+      padding: auto;
+      height: 440px;
+    }
   }
 
   &__subtitle {
@@ -32,13 +56,35 @@
     &.amount {
       text-align: right;
       margin-bottom: 23px;
+
+      @media(max-width: 1024px) {
+        text-align: left;
+        margin-bottom: 30px;
+      }
     }
 
     &.total {
       text-align: right;
       margin-bottom: 58px;
       letter-spacing: 2px;
+
+      @media(max-width: 1024px) {
+        text-align: left;
+        margin-bottom: 68px;
+      }
+
+      & span {
+
+        @media(max-width: 1024px) {
+          display: inline-block;
+          padding-left: 15px;
+        }
+      }
     }
+  }
+
+  &__amount {
+    margin-left: 30px;
   }
 }
 
@@ -97,8 +143,16 @@
 .amount-section {
   margin-bottom: 10px;
 
+  @media(max-width: 1024px) {
+    margin-bottom: 30px;
+  }
+
   &:last-of-type {
     margin-bottom: 50px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 25px;
+    }
   }
 }
 
@@ -109,6 +163,10 @@
   font-size: 22px;
   font-weight: 300;
   text-align: left;
+
+  @media(max-width: 1024px) {
+    margin-bottom: 8px;
+  }
 }
 
 .amount-control {
@@ -118,6 +176,10 @@
   width: 150px;
   height: 50px;
   border: 3px solid #000;
+
+  @media(max-width: 1024px) {
+    width: 175px;
+  }
 
   & button {
     font-family: 'Roboto', sans-serif;
@@ -144,6 +206,10 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
+
+  @media(max-width: 1024px) {
+    justify-content: flex-start;
+  }
 }
 
 .buy-btn {
