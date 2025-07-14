@@ -3,6 +3,10 @@
 
   &__title {
     margin-bottom: 103px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 75px;
+    }
   }
 
   &__body {
@@ -10,11 +14,24 @@
     justify-content: space-between;
   }
 
+  &__descr {
+    flex-basis: 300px;
+
+    @media(max-width: 1024px) {
+      flex-basis: 275px;
+    }
+  }
+
   &__subtitle {
     margin-bottom: 50px;
     font-family: 'Roboto', sans-serif;
     font-size: 28px;
     font-weight: 500;
+
+    @media(max-width: 1024px) {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
   }
 
   &__list {
@@ -27,12 +44,39 @@
       font-size: 22px;
       font-weight: 300;
 
+      @media(max-width: 1024px) {
+        font-size: 20px;
+        margin-bottom: 15px;
+      }
+
       & span {
         text-transform: lowercase;
       }
 
       & a {
         color: #000;
+      }
+    }
+  }
+
+  &__map {
+    flex-basis: calc(100% - 300px);
+    height: 100%;
+    max-width: 960px;
+    margin-left: 40px;
+
+    @media(max-width: 1024px) {
+      flex-basis: calc(100% - 275px);
+      margin-left: 25px;
+      max-width: 694px;
+      max-height: 454px;
+    }
+
+    & > .pic {
+      padding: 32.5% 0;
+
+      @media(max-width: 1024px) {
+        padding: 32.8% 0;
       }
     }
   }
