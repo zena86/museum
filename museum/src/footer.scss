@@ -1,8 +1,12 @@
 .footer {
 
   &__top {
-    padding: 85px 0 49px;
+    padding: 85px 0 48px;
     border-bottom: 3px solid #666666;
+
+    @media(max-width: 1200px) {
+      padding: 62px 0 50px;
+    }
   }
 
   &__body {
@@ -11,10 +15,18 @@
 
   &__menu {
     display: flex;
-    margin-left: 145px;
+    margin-left: 10%;
+
+    @media(max-width: 1200px) {
+      margin-left: 4.2%;
+    }
 
     & ul {
-      margin-right: 170px;
+      margin-right: 92%;
+
+      @media(max-width: 1200px) {
+        margin-right: 65%;
+      }
     }
 
     & li {
@@ -80,7 +92,7 @@
 
 .socials {
   display: flex;
-  margin-bottom: 5px;
+  //margin-bottom: 5px;
 
   &__item {
     width: 48px;
