@@ -19,6 +19,7 @@
       flex-basis: 100%;
       max-width: 100%;
       margin-bottom: 40px;
+      margin-right: 0;
     }
   }
 
@@ -27,6 +28,10 @@
 
     @media(max-width: 1024px) {
       margin-bottom: 75px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 8px;
     }
   }
 
@@ -72,6 +77,13 @@
     @media(max-width: 1024px) {
       flex-basis: 74%;
       padding: 35.6% 0;
+      width: auto;
+      height: auto;
+    }
+
+    @media(max-width: 768px) {
+      flex-basis: 100%;
+      padding: 48.5% 0;
       width: auto;
       height: auto;
     }
