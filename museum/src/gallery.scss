@@ -7,6 +7,10 @@
     @media(max-width: 1024px) {
       margin-bottom: 51px;
     }
+
+    @media(max-width: 768px) {
+      margin-bottom: 40px;
+    }
   }
 
   & .picture-container {
@@ -16,6 +20,10 @@
 
     @media(max-width: 1460px) {
       height: 170vh;
+    }
+
+    @media(max-width: 768px) {
+      height: 1080px;
     }
 
     &::after {
@@ -32,8 +40,17 @@
       column-count: 3;
       gap: 36px;
 
+      @media(max-width: 768px) {
+        column-count: 2;
+        gap: 24px;
+      }
+
       & .down {
         padding-top: 50px;
+
+        @media(max-width: 768px) {
+          padding-top: 0;
+        }
       }
 
       & img {
@@ -42,6 +59,10 @@
         height: auto;
         display: block;
         margin-bottom: 24px;
+
+        &:first-child {
+          margin-top: 50px;
+        }
       }
     }
   }
