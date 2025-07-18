@@ -6,6 +6,10 @@
     @media(max-width: 1024px) {
       margin-bottom: 75px;
     }
+
+    @media(max-width: 768px) {
+      margin-bottom: 62px;
+    }
   }
 
   &__body {
@@ -17,6 +21,10 @@
     @media(max-width: 1024px) {
       gap: 60px 108px;
       margin-bottom: 6px;
+    }
+
+    @media(max-width: 768px) {
+      gap: 41px 56px;
     }
   }
 
@@ -37,6 +45,11 @@
       height: 345px;
     }
 
+    @media(max-width: 768px) {
+      width: 280px;
+      height: 300px;
+    }
+
     &:hover {
 
       .card__title::after {
@@ -54,6 +67,11 @@
         width: 330px;
         height: 215px;
       }
+
+      @media(max-width: 768px) {
+        width: 280px;
+        height: 180px;
+      }
     }
 
     &__title {
@@ -70,6 +88,10 @@
         font-size: 28px;
         letter-spacing: 3px;
         margin-bottom: 20px;
+      }
+
+      @media(max-width: 768px) {
+        font-size: 22px;
       }
 
       &::after {
@@ -97,6 +119,10 @@
 
       @media(max-width: 1024px) {
         font-size: 20px;
+      }
+
+      @media(max-width: 768px) {
+        font-size: 18px;
       }
     }
 

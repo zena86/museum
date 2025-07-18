@@ -10,17 +10,10 @@
   }
 
   &__inner {
-    //position: relative;
-    // background-image: url("assets/img/welcome.jpg");
-    // background-repeat: no-repeat;
-    // background-position: right bottom;
     min-height: 750px;
     padding: 150px 0;
 
     @media(max-width: 1460px) {
-      // background-size: contain;
-      //min-height: 525px;
-      //padding: 50px 0;
     }
 
     @media(max-width: 1024px) {
