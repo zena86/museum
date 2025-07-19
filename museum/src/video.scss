@@ -119,14 +119,14 @@
       &.start, &.volume, &.fullscreen {
         & svg {
           transition: var(--transition);
-          fill: #b3b3b3;
+          fill: var(--ic-unvisited);
         }
 
         &:hover {
 
           & svg {
             transition: var(--transition);
-            fill: var(--accent-active);
+            fill: var(--ic-hover);
           }
         }
       }
