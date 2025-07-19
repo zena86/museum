@@ -106,7 +106,7 @@
   }
 
   &__controlls {
-    height: 85px;
+    height: 86px;
     width: 100%;
     background-color: #000;
     display: flex;
@@ -134,17 +134,18 @@
   }
 
   &__progress {
-    background: linear-gradient(to right, var(--accent) 0%, var(--accent) 40%, var(--gray) 40%, var(--gray) 100%);
     height: 8px;
     outline: none;
     transition: var(--transition);
     -webkit-appearance: none;
 
     &.long {
+      background: linear-gradient(to right, var(--accent) 0%, var(--accent) 54%, var(--gray) 54%, var(--gray) 100%);
       width: 929px;
     }
 
     &.short {
+      background: linear-gradient(to right, var(--accent) 0%, var(--accent) 44%, var(--gray) 44%, var(--gray) 100%);
       width: 155px;
     }
   }

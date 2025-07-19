@@ -59,7 +59,7 @@ button {
 }
 
 .section {
-  padding: 76px 0;
+  padding: 75px 0;
 }
 
 .gradient {
@@ -85,6 +85,7 @@ button {
   font-style: normal;
   font-size: 80px;
   letter-spacing: 5px;
+  line-height: 90px;
   text-transform: uppercase;
   color: var(--accent-active);
 }
@@ -95,7 +96,7 @@ button {
   &::after {
     content: "";
     position: absolute;
-    bottom: -29px;
+    bottom: -28px;
     left: 0;
     right: 0;
     height: 3px;
