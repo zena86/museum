@@ -6,15 +6,24 @@
   }
 
   &__inner {
-    background-image: url("assets/img/welcome.jpg");
-    background-repeat: no-repeat;
-    background-position: right bottom;
     min-height: 750px;
     padding: 150px 0;
   }
 
   &__info {
+    position: relative;
+    z-index: 10;
     max-width: 600px;
+  }
+
+  &__pic {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    max-width: 1000px;
+    max-height: 750px;
+    height: 750px;
   }
 
   &__title {
@@ -45,6 +54,7 @@
   &__body {
     display: flex;
     align-items: center;
+    margin: 0 auto;
   }
 
   &__num {
