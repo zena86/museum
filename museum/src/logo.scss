@@ -4,10 +4,13 @@
 
     &__title {
       display: block;
-      padding-left: 73px;
+      position: relative;
+      right: 0;
+      padding-left: 76px;
+      font-family: "Forum", serif;
       text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 26px;
+      letter-spacing: 5px;
+      font-size: 28px;
       font-weight: 400;
       background-image: url("assets/svg/logo.svg");
       background-repeat: no-repeat;
