@@ -4,6 +4,8 @@
   --gold-active: #7E6C51;
   --accent-active: #9d8665;
   --gray: #c4c4c4;
+  --ic-unvisited: #b3b3b3;
+  --ic-hover: #989898;
   --bg: #030303;
   --bullet: #333333;
   --inactive: #999999;
@@ -76,9 +78,9 @@ button {
 
 .ellipsis {
   display: block;
-  white-space: nowrap;         /* Не переносить текст */
-  overflow: hidden;            /* Скрыть всё, что выходит за границу */
-  text-overflow: ellipsis;     /* Добавить троеточие */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .section {
