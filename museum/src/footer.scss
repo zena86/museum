@@ -131,8 +131,6 @@
   display: flex;
 
   &__item {
-    width: 48px;
-    height: 48px;
     margin-right: 25px;
 
     &:last-child {
@@ -141,76 +139,29 @@
   }
 
   &__link {
-    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    width: 48px;
+    height: 48px;
+    border: 1px solid #666666;
+    border-radius: 50%;
     transition: var(--transition);
 
-    &:hover::after {
+    &:hover {
+      transition: var(--transition);
       border: 1px solid var(--accent-active);
-      background-color: var(--accent-active);
-    }
 
-    &::after {
-      content: '';
-      position: absolute;
-      width: 48px;
-      height: 48px;
-      border: 1px solid #666666;
-      border-radius: 50%;
-    }
-
-    &.youtube {
-      &::after {
+      & svg {
         transition: var(--transition);
-        background: url('assets/svg/youtube.svg') no-repeat center center;
-      }
-
-      &:hover::after {
-        background-color: var(--accent-active);
+        fill: var(--accent-active);
       }
     }
+  }
 
-    &.instagram {
-      &::after {
-        transition: var(--transition);
-        background: url('assets/svg/instagram.svg') no-repeat center center;
-      }
-
-      &:hover::after {
-        background-color: var(--accent-active);
-      }
-    }
-
-    &.fb {
-      &::after {
-        transition: var(--transition);
-        background: url('assets/svg/fb.svg') no-repeat center center;
-      }
-
-      &:hover::after {
-        background-color: var(--accent-active);
-      }
-    }
-
-    &.twitter {
-      &::after {
-        transition: var(--transition);
-        background: url('assets/svg/twitter.svg') no-repeat center center;
-      }
-
-      &:hover::after {
-        background-color: var(--accent-active);
-      }
-    }
-
-    &.pinterest {
-      &::after {
-        transition: var(--transition);
-        background: url('assets/svg/pinterest.svg') no-repeat center center;
-      }
-
-      &:hover::after {
-        background-color: var(--accent-active);
-      }
-    }
+  & svg {
+    fill: #fff;
+    transition: var(--transition);
   }
 }
