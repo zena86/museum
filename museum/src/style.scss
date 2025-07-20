@@ -131,6 +131,11 @@ button {
     font-size: 40px;
     line-height: 60px;
   }
+
+  @media(max-width: 533px) {
+    font-size: 28px;
+    line-height: 40px;
+  }
 }
 
 .underline-title {
