@@ -16,6 +16,13 @@
     @media(max-width: 1024px) {
       padding-left: 80px;
     }
+
+    @media(max-width: 768px) {
+      padding-left: 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
   }
 
   &__top {
@@ -29,6 +36,10 @@
     @media(max-width: 1024px) {
       margin-bottom: 75px;
     }
+
+    @media(max-width: 768px) {
+      margin-bottom: 62px;
+    }
   }
 
   &__pic {
@@ -40,6 +51,11 @@
       max-width: 700px;
       padding: auto;
       height: 440px;
+    }
+
+    @media(max-width: 768px) {
+      max-width: 444px;
+      height: 340px;
     }
   }
 
@@ -61,6 +77,10 @@
         text-align: left;
         margin-bottom: 30px;
       }
+
+      @media(max-width: 768px) {
+        margin-bottom: 40px;
+      }
     }
 
     &.total {
@@ -71,6 +91,10 @@
       @media(max-width: 1024px) {
         text-align: left;
         margin-bottom: 68px;
+      }
+
+      @media(max-width: 768px) {
+        margin-bottom: 39px;
       }
 
       & span {
@@ -85,6 +109,10 @@
 
   &__amount {
     margin-left: 30px;
+
+    @media(max-width: 768px) {
+      margin-left: 10px;
+    }
   }
 }
 
@@ -147,11 +175,19 @@
     margin-bottom: 30px;
   }
 
+  @media(max-width: 768px) {
+    margin-bottom: 24px;
+  }
+
   &:last-of-type {
     margin-bottom: 48px;
 
     @media(max-width: 1024px) {
       margin-bottom: 25px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 40px;
     }
   }
 }
@@ -196,10 +232,14 @@
 .number {
   all: unset;
   text-align: center;
-  padding-left: 15px;
+  // padding-left: 15px;
   font-family: 'Roboto', sans-serif;
   font-size: 22px;
   font-weight: 300;
+
+  // @media(max-width: 768px) {
+  //   padding-left: 0;
+  // }
 }
 
 .btn-container {
@@ -209,6 +249,11 @@
 
   @media(max-width: 1024px) {
     justify-content: flex-start;
+  }
+
+  @media(max-width: 768px) {
+    position: relative;
+    left: 5px;
   }
 }
 
