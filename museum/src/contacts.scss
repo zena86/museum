@@ -7,11 +7,19 @@
     @media(max-width: 1024px) {
       margin-bottom: 75px;
     }
+
+    @media(max-width: 768px) {
+      margin-bottom: 60px;
+    }
   }
 
   &__body {
     display: flex;
     justify-content: space-between;
+
+    @media(max-width: 768px) {
+      flex-direction: column;
+    }
   }
 
   &__descr {
@@ -19,6 +27,11 @@
 
     @media(max-width: 1024px) {
       flex-basis: 275px;
+    }
+
+    @media(max-width: 768px) {
+      flex-basis: auto;
+      margin-bottom: 23px;
     }
   }
 
@@ -31,6 +44,11 @@
     @media(max-width: 1024px) {
       font-size: 24px;
       margin-bottom: 30px;
+    }
+
+    @media(max-width: 768px) {
+      font-size: 20px;
+      margin-bottom: 40px;
     }
   }
 
@@ -47,6 +65,10 @@
       @media(max-width: 1024px) {
         font-size: 20px;
         margin-bottom: 15px;
+      }
+
+      @media(max-width: 768px) {
+        font-size: 18px;
       }
 
       & span {
@@ -70,6 +92,13 @@
       margin-left: 25px;
       max-width: 694px;
       max-height: 454px;
+    }
+
+    @media(max-width: 768px) {
+      margin-left: 0;
+      margin-bottom: 30px;
+      max-width: 728px;
+      min-height: 476px;
     }
 
     & > .pic {
