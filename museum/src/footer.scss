@@ -1,7 +1,7 @@
 .footer {
 
   &__top {
-    padding: 85px 0 48px;
+    padding: 84px 0 49px;
     border-bottom: 3px solid #666666;
 
     @media(max-width: 1200px) {
@@ -57,6 +57,7 @@
     flex-grow: 1;
     align-items: end;
     justify-content: end;
+    margin-bottom: 7px;
   }
 
   &__bottom {
@@ -92,7 +93,6 @@
 
 .socials {
   display: flex;
-  //margin-bottom: 5px;
 
   &__item {
     width: 48px;
