@@ -114,7 +114,10 @@
       margin-left: 0;
       margin-bottom: 30px;
       max-width: 728px;
-      min-height: 476px;
+    }
+
+    @media(max-width: 420px) {
+      margin-bottom: 3px;
     }
 
     & > .pic {

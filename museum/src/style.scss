@@ -63,6 +63,13 @@ button {
   }
 }
 
+.hide-420 {
+
+  @media(max-width: 650px) {
+    display: none;
+  }
+}
+
 .pic {
   position: relative;
 
