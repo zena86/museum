@@ -11,6 +11,10 @@
     @media(max-width: 768px) {
       margin-bottom: 60px;
     }
+
+    @media(max-width: 420px) {
+      margin-bottom: 62px;
+    }
   }
 
   &__body {
@@ -33,6 +37,10 @@
       flex-basis: auto;
       margin-bottom: 23px;
     }
+
+    @media(max-width: 420px) {
+      margin-bottom: 25px;
+    }
   }
 
   &__subtitle {
@@ -49,6 +57,10 @@
     @media(max-width: 768px) {
       font-size: 20px;
       margin-bottom: 40px;
+    }
+
+    @media(max-width: 420px) {
+      font-size: 16px;
     }
   }
 
@@ -69,6 +81,10 @@
 
       @media(max-width: 768px) {
         font-size: 18px;
+      }
+
+      @media(max-width: 420px) {
+        font-size: 16px;
       }
 
       & span {
