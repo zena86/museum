@@ -7,6 +7,10 @@
     @media(max-width: 1024px) {
       margin-bottom: 0;
     }
+
+    @media(max-width: 533px) {
+      flex-direction: column;
+    }
   }
 
   &__panel {
@@ -18,10 +22,14 @@
     }
 
     @media(max-width: 768px) {
-      padding-left: 0px;
+      padding: 0px 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
+    }
+
+    @media(max-width: 533px) {
+      padding: 0;
     }
   }
 
@@ -57,6 +65,16 @@
       max-width: 444px;
       height: 340px;
     }
+
+    @media(max-width: 533px) {
+      height: 160px;
+      max-width: 100%;
+      margin: 20px 0 40px;
+    }
+
+    @media(max-width: 420px) {
+      margin: 0 0 40px;
+    }
   }
 
   &__subtitle {
@@ -64,6 +82,10 @@
     font-size: 28px;
     font-weight: 700;
     margin-bottom: 25px;
+
+    @media(max-width: 420px) {
+      font-size: 16px;
+    }
 
     &.type {
       margin-bottom: 49px;
@@ -81,6 +103,14 @@
       @media(max-width: 768px) {
         margin-bottom: 40px;
       }
+
+      @media(max-width: 533px) {
+        text-align: center;
+      }
+
+      @media(max-width: 420px) {
+        margin-bottom: 20px;
+      }
     }
 
     &.total {
@@ -97,11 +127,23 @@
         margin-bottom: 39px;
       }
 
+      @media(max-width: 533px) {
+        text-align: center;
+      }
+
+      @media(max-width: 420px) {
+        letter-spacing: 0;
+      }
+
       & span {
 
         @media(max-width: 1024px) {
           display: inline-block;
           padding-left: 15px;
+        }
+
+        @media(max-width: 420px) {
+          padding-left: 5px;
         }
       }
     }
@@ -112,6 +154,10 @@
 
     @media(max-width: 768px) {
       margin-left: 10px;
+    }
+
+    @media(max-width: 533px) {
+      margin-left: 0;
     }
   }
 }
@@ -179,6 +225,10 @@
     margin-bottom: 24px;
   }
 
+  @media(max-width: 420px) {
+    margin-bottom: 22px;
+  }
+
   &:last-of-type {
     margin-bottom: 48px;
 
@@ -202,6 +252,11 @@
 
   @media(max-width: 1024px) {
     margin-bottom: 8px;
+  }
+
+  @media(max-width: 420px) {
+    font-size: 16px;
+    margin-bottom: 14px;
   }
 }
 
@@ -232,14 +287,9 @@
 .number {
   all: unset;
   text-align: center;
-  // padding-left: 15px;
   font-family: 'Roboto', sans-serif;
   font-size: 22px;
   font-weight: 300;
-
-  // @media(max-width: 768px) {
-  //   padding-left: 0;
-  // }
 }
 
 .btn-container {
@@ -254,6 +304,10 @@
   @media(max-width: 768px) {
     position: relative;
     left: 5px;
+  }
+
+  @media(max-width: 533px) {
+    left: 0;
   }
 }
 
@@ -272,6 +326,10 @@
   color: #fff;
   text-transform: capitalize;
   transition: var(--transition);
+
+  @media(max-width: 420px) {
+    font-size: 16px;
+  }
 
   &:hover {
     background-color: var(--accent-active);
