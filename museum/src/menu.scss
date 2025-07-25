@@ -107,6 +107,7 @@
         @media(max-width: 420px) {
           max-width: calc((100% - 24px) / 3);
           min-height: 95px;
+          height: auto;
           order: 2;
         }
       }
