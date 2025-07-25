@@ -22,6 +22,10 @@
       height: 170vh;
     }
 
+    @media(max-width: 1024px) {
+      height: 1265px;
+    }
+
     @media(max-width: 768px) {
       height: 1080px;
     }
@@ -65,7 +69,7 @@
         margin-bottom: 24px;
 
         &:first-child {
-          margin-top: 50px;
+          padding-top: 50px;
         }
       }
     }

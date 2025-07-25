@@ -1,6 +1,9 @@
 .video {
+  margin-bottom: 5px;
 
-  margin-bottom: 40px;
+  @media(max-width: 1024px) {
+    margin-bottom: 10px;
+  }
 
   @media(max-width: 420px) {
     margin-top: -4px;

@@ -1,5 +1,9 @@
 .explore {
 
+  @media(max-width: 1200px) {
+    padding-bottom: 60px;
+  }
+
   &__body {
     display: flex;
     justify-content: space-between;

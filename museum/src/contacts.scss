@@ -1,5 +1,10 @@
 .contacts {
-  margin-bottom: -3px;
+  margin-bottom: -5px;
+
+  @media(max-width: 1024px) {
+    margin-bottom: 0;
+    padding-bottom: 62px;
+  }
 
   &__title {
     margin-bottom: 103px;
