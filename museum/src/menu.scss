@@ -19,8 +19,8 @@
 
     @media(max-width: 768px) {
       width: 100%;
-      top: 111px;
-      height: calc(100vh - 111px);
+      top: 108px;
+      height: calc(100vh - 108px);
       max-height: 100%;
       padding-left: 55px;
       padding-right: 55px;
@@ -196,6 +196,10 @@
 
     @media(max-width: 1024px) {
       display: block;
+    }
+
+    @media(max-width: 420px) {
+      top: 0;
     }
 
     & span,

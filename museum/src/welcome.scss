@@ -7,6 +7,10 @@
     @media(max-width: 768px) {
       padding-bottom: 1px;
     }
+
+    @media(max-width: 420px) {
+      padding-top: 10px;
+    }
   }
 
   &__inner {
@@ -119,6 +123,10 @@
     @media(max-width: 533px) {
       font-size: 16px;
     }
+
+    @media(max-width: 420px) {
+      margin-bottom: 50px;
+    }
   }
 
   &__link {
@@ -157,6 +165,11 @@
 
     @media(max-width: 533px) {
       margin: 20px 0 19px;
+    }
+
+    @media(max-width: 420px) {
+      position: relative;
+      left: -4px;
     }
 
   &__body {

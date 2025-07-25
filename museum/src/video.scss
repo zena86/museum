@@ -12,6 +12,7 @@
   @media(max-width: 420px) {
     margin-top: -4px;
     margin-bottom: -2px;
+    padding-bottom: 39px;
   }
 
   &__body {
@@ -328,12 +329,16 @@
         }
 
         @media(max-width: 420px) {
-          margin: 0 8px 0 30px;
+          margin: 0 10px 0 25px;
         }
 
         & svg {
           @media(max-width: 768px) {
             transform: scale(0.77);
+          }
+
+          @media(max-width: 420px) {
+            transform: scale(0.52);
           }
         }
       }
@@ -384,7 +389,7 @@
       }
 
       @media(max-width: 420px) {
-        max-width: 30vw;
+        max-width: 55vw;
       }
     }
   }

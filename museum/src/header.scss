@@ -30,6 +30,14 @@
 
     & h1 {
       padding-left: 75px;
+
+      @media(max-width: 420px) {
+        padding-left: 85px;
+      }
+
+      @media(max-width: 419px) {
+        left: -16vw;
+      }
     }
 
     @media(max-width: 419px) {

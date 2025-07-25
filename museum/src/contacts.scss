@@ -10,6 +10,10 @@
     padding-bottom: 59px;
   }
 
+  @media(max-width: 420px) {
+    padding-bottom: 35px;
+  }
+
   &__title {
     margin-bottom: 103px;
 
