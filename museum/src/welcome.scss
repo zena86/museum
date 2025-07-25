@@ -42,6 +42,12 @@
     @media(max-width: 1024px) {
       max-width: 400px;
     }
+
+    &._active {
+      @media(max-width: 1024px) {
+        display: none;
+      }
+    }
   }
 
   &__pic {

@@ -11,9 +11,11 @@ import './contacts.scss';
 import './footer.scss';
 
 import './logo.scss';
+import './menu.scss';
 
 import './progress.js';
 import './amount.js';
+import './burger.js';
 
 console.log(`
   Суммарно - 160 баллов.
