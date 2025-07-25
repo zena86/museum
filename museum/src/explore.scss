@@ -4,6 +4,10 @@
     padding-bottom: 60px;
   }
 
+  @media(max-width: 768px) {
+    padding-bottom: 40px;
+  }
+
   &__body {
     display: flex;
     justify-content: space-between;

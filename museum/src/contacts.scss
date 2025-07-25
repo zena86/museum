@@ -6,6 +6,10 @@
     padding-bottom: 62px;
   }
 
+  @media(max-width: 768px) {
+    padding-bottom: 59px;
+  }
+
   &__title {
     margin-bottom: 103px;
 
