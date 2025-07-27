@@ -1,5 +1,15 @@
 .visiting {
-  padding-bottom: 42px;
+  @media(max-width: 1024px) {
+    padding-bottom: 55px;
+  }
+
+  @media(max-width: 768px) {
+    padding-bottom: 42px;
+  }
+
+  @media(max-width: 420px) {
+    padding-bottom: 40px;
+  }
 
   &__title {
     margin-bottom: 102px;
@@ -81,7 +91,7 @@
       }
 
       @media(max-width: 420px) {
-        margin-bottom: 20px;
+        margin-bottom: 18px;
       }
     }
 

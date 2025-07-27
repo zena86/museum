@@ -14,24 +14,20 @@
   }
 
   & .picture-container {
-    height: 1960px;
+    height: 102.3vw;
     overflow-y: hidden;
     position: relative;
 
-    @media(max-width: 1460px) {
-      height: 170vh;
-    }
-
     @media(max-width: 1024px) {
-      height: 1265px;
+      height: 123.5vw;
     }
 
     @media(max-width: 768px) {
-      height: 1080px;
+      height: 140.3vw;
     }
 
     @media(max-width: 420px) {
-      height: 637px;
+      height: 151.7vw;
     }
 
     &::after {
