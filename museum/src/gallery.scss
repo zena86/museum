@@ -14,7 +14,7 @@
   }
 
   & .picture-container {
-    height: 102.3vw;
+    height: 102.2vw;
     overflow-y: hidden;
     position: relative;
 
@@ -23,11 +23,11 @@
     }
 
     @media(max-width: 768px) {
-      height: 140.3vw;
+      height: 140.5vw;
     }
 
     @media(max-width: 420px) {
-      height: 151.7vw;
+      height: 151.9vw;
     }
 
     &::after {
