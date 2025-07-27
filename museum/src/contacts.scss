@@ -1,9 +1,8 @@
 .contacts {
-  margin-bottom: -5px;
 
   @media(max-width: 1024px) {
     margin-bottom: 0;
-    padding-bottom: 62px;
+    padding-bottom: 64px;
   }
 
   @media(max-width: 768px) {
@@ -18,7 +17,7 @@
     margin-bottom: 103px;
 
     @media(max-width: 1024px) {
-      margin-bottom: 75px;
+      margin-bottom: 73px;
     }
 
     @media(max-width: 768px) {
@@ -64,7 +63,7 @@
 
     @media(max-width: 1024px) {
       font-size: 24px;
-      margin-bottom: 30px;
+      margin-bottom: 32px;
     }
 
     @media(max-width: 768px) {
