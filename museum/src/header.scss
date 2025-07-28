@@ -1,32 +1,43 @@
 .header {
   padding: 58px 0 60px;
 
+  @media(max-width: 1024px) {
+    padding: 49px 0;
+  }
+
+  @media(max-width: 768px) {
+    padding: 40px 0 37px;
+  }
+
+  @media(max-width: 420px) {
+    padding: 25px 0;
+  }
+
   &__body {
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
 
-  &__menu {
-    display: flex;
-  }
+  &__logo {
 
-  &__menu li a {
-    display: block;
-    margin-left: 56px;
-    font-family: "Roboto", sans-serif;
-    font-size: 22px;
-    font-weight: 100;
-    letter-spacing: 2px;
-    color: #fff;
-    transition: var(--transition);
-
-    &:hover {
-      color: var(--accent-active);
+    @media(max-width: 420px) {
+      transform: scale(0.65);
+      position: relative;
+      left: -40px;
+      letter-spacing: 0;
     }
 
-    &:active {
-      color: var(--gold-active);
+    & h1 {
+      padding-left: 75px;
+
+      @media(max-width: 420px) {
+        padding-left: 85px;
+      }
+
+      @media(max-width: 419px) {
+        left: 0;
+      }
     }
   }
 }

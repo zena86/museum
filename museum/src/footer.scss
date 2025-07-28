@@ -1,37 +1,150 @@
 .footer {
 
   &__top {
-    padding: 84px 0 49px;
+    padding: 84px 0 25px;
     border-bottom: 3px solid #666666;
+
+    @media(max-width: 1200px) {
+      padding: 62px 0 26px;
+    }
+
+    @media(max-width: 768px) {
+      padding: 50px 0 25px;
+    }
+
+    @media(max-width: 420px) {
+      padding: 35px 0 15px;
+    }
   }
 
   &__body {
     display: flex;
+
+    @media(max-width: 990px) {
+      flex-wrap: wrap;;
+    }
+
+    @media(max-width: 650px) {
+      flex-direction: column;
+    }
+  }
+
+  &__logo {
+    @media(max-width: 420px) {
+      transform: scale(0.65);
+      position: relative;
+      left: -68px;
+    }
+
+    @media(max-width: 419px) {
+      left: -16vw;
+    }
   }
 
   &__menu {
-    display: flex;
-    margin-left: 142px;
+    margin-left: 9.8%;
+
+    @media(max-width: 1200px) {
+      margin-left: 4.2%;
+    }
+
+    @media(max-width: 990px) {
+      flex-grow: 1;
+      margin-left: 90px;
+    }
+
+    @media(max-width: 768px) {
+      padding-top: 7px;
+      padding-left: 7px;
+      flex-grow: 1;
+      flex-basis: 50%;
+      justify-content: space-around;
+    }
+
+    @media(max-width: 650px) {
+      margin-left: 0;
+    }
+
+    @media(max-width: 420px) {
+      padding-left: 0;
+    }
 
     & ul {
-      margin-right: 170px;
+      display: grid;
+      grid-template-rows: repeat(3, auto);
+      grid-auto-flow: column;
+      gap: 0 170px;
+      list-style: none;
+      padding: 0;
+
+      @media(max-width: 1200px) {
+        margin-right: 65%;
+        gap: 0 12vw;
+      }
+
+      @media(max-width: 990px) {
+        margin-right: 0;
+      }
+
+      @media(max-width: 768px) {
+        margin-right: 0;
+      }
+
+      @media(max-width: 650px) {
+        margin-top: 40px;
+        grid-template-rows: repeat(2, auto);
+      }
+
+      @media(max-width: 420px) {
+        margin-top: 27px;
+      }
     }
 
     & li {
       line-height: normal;
       margin-bottom: 25px;
 
-      &:last-child {
-        margin-bottom: 0;
+      @media(max-width: 420px) {
+        margin-bottom: 30px;
+      }
+
+      &.pos {
+        @media(max-width: 420px) {
+          position: relative;
+          right: -17px;
+        }
+
+        @media(max-width: 419px) {
+          position: static;
+        }
+      }
+
+      &.pos2 {
+        @media(max-width: 420px) {
+          position: relative;
+          left: 20px;
+        }
+
+        @media(max-width: 419px) {
+          position: static;
+        }
       }
 
       & a {
         font-family: "Roboto", sans-serif;
         font-size: 22px;
-        font-weight: 100;
+        font-weight: 200;
         letter-spacing: 2px;
         color: #fff;
         transition: var(--transition);
+
+        @media(max-width: 768px) {
+          font-size: 18px;
+        }
+
+        @media(max-width: 420px) {
+          font-size: 16px;
+        }
 
         &:hover {
           color: var(--accent-active);
@@ -42,18 +155,56 @@
 
   &__socials {
     display: flex;
+    position: relative;
+    top: -30px;
     flex-grow: 1;
     align-items: end;
     justify-content: end;
+
+    @media(max-width: 1200px) {
+      top: -25px;
+      margin-left: 40px;
+      margin-top: 40px;
+    }
+
+    @media(max-width: 768px) {
+      font-size: 18px;
+      max-width: calc(100vw - 241px);
+      margin: 47px 0 -10px auto;
+      justify-content: center;
+    }
+
+    @media(max-width: 650px) {
+      max-width: 100%;
+      margin: 40px auto 0;
+    }
+
+    @media(max-width: 420px) {
+      margin: 35px auto 0;
+    }
   }
 
   &__bottom {
-    padding: 50px 0 45px;
+    padding: 49px 0 45px;
+
+    @media(max-width: 768px) {
+      padding: 35px 0;
+    }
+
+    @media(max-width: 420px) {
+      padding: 40px 0 35px;
+    }
   }
 
   &__box {
     display: flex;
     justify-content: space-between;
+
+    & a.hide-420 {
+      @media(max-width: 650px) {
+        display: none;
+      }
+  }
 
     & a, & span {
       display: block;
@@ -62,6 +213,10 @@
       font-weight: 100;
       letter-spacing: 2px;
       color: #fff;
+
+      @media(max-width: 420px) {
+        font-size: 16px;
+      }
     }
 
     & a {
@@ -80,10 +235,13 @@
 
 .socials {
   display: flex;
-  margin-bottom: 7px;
 
   &__item {
     margin-right: 25px;
+
+    @media(max-width: 420px) {
+      margin-right: 5px;
+    }
 
     &:last-child {
       margin-right: 0;
@@ -110,79 +268,10 @@
         fill: var(--accent-active);
       }
     }
+  }
 
-    & svg {
-      fill: #fff;
-      transition: var(--transition);
-    }
-
-    // &:hover::after {
-    //   border: 1px solid var(--accent-active);
-    //   background-color: var(--accent-active);
-    // }
-
-    // &::after {
-    //   content: '';
-    //   position: absolute;
-    //   width: 48px;
-    //   height: 48px;
-    //   border: 1px solid #666666;
-    //   border-radius: 50%;
-    // }
-
-    // &.youtube {
-    //   &::after {
-    //     transition: var(--transition);
-    //     background: url('assets/svg/youtube.svg') no-repeat center center;
-    //   }
-
-    //   &:hover::after {
-    //     background-color: var(--accent-active);
-    //   }
-    // }
-
-    // &.instagram {
-    //   &::after {
-    //     transition: var(--transition);
-    //     background: url('assets/svg/instagram.svg') no-repeat center center;
-    //   }
-
-    //   &:hover::after {
-    //     background-color: var(--accent-active);
-    //   }
-    // }
-
-    // &.fb {
-    //   &::after {
-    //     transition: var(--transition);
-    //     background: url('assets/svg/fb.svg') no-repeat center center;
-    //   }
-
-    //   &:hover::after {
-    //     background-color: var(--accent-active);
-    //   }
-    // }
-
-    // &.twitter {
-    //   &::after {
-    //     transition: var(--transition);
-    //     background: url('assets/svg/twitter.svg') no-repeat center center;
-    //   }
-
-    //   &:hover::after {
-    //     background-color: var(--accent-active);
-    //   }
-    // }
-
-    // &.pinterest {
-    //   &::after {
-    //     transition: var(--transition);
-    //     background: url('assets/svg/pinterest.svg') no-repeat center center;
-    //   }
-
-    //   &:hover::after {
-    //     background-color: var(--accent-active);
-    //   }
-    // }
+  & svg {
+    fill: #fff;
+    transition: var(--transition);
   }
 }

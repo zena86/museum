@@ -1,13 +1,47 @@
 .tickets {
 
+  @media(max-width: 1024px) {
+    padding-bottom: 60px;
+  }
+
+  @media(max-width: 768px) {
+    padding-bottom: 40px;
+  }
+
+  @media(max-width: 420px) {
+    padding-bottom: 43px;
+  }
+
   &__body {
     display: flex;
-    margin-bottom: -5px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 0;
+    }
+
+    @media(max-width: 533px) {
+      flex-direction: column;
+    }
   }
 
   &__panel {
     padding-left: 60px;
     flex-grow: 1;
+
+    @media(max-width: 1024px) {
+      padding-left: 50px;
+    }
+
+    @media(max-width: 768px) {
+      padding: 0px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media(max-width: 533px) {
+      padding: 0;
+    }
   }
 
   &__top {
@@ -17,6 +51,41 @@
 
   &__title {
     margin-bottom: 104px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 75px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 62px;
+    }
+  }
+
+  &__pic {
+    width: 100%;
+    max-width: 720px;
+    padding: 19.1% 0;
+
+    @media(max-width: 1024px) {
+      max-width: 700px;
+      padding: auto;
+      height: 440px;
+    }
+
+    @media(max-width: 768px) {
+      max-width: 444px;
+      height: 340px;
+    }
+
+    @media(max-width: 533px) {
+      height: 160px;
+      max-width: 100%;
+      margin: 20px 0 40px;
+    }
+
+    @media(max-width: 420px) {
+      margin: 0 0 40px;
+    }
   }
 
   &__subtitle {
@@ -25,6 +94,10 @@
     font-weight: 700;
     margin-bottom: 25px;
 
+    @media(max-width: 420px) {
+      font-size: 16px;
+    }
+
     &.type {
       margin-bottom: 49px;
     }
@@ -32,12 +105,70 @@
     &.amount {
       text-align: right;
       margin-bottom: 23px;
+
+      @media(max-width: 1024px) {
+        text-align: left;
+        margin-bottom: 30px;
+      }
+
+      @media(max-width: 768px) {
+        margin-bottom: 40px;
+      }
+
+      @media(max-width: 533px) {
+        text-align: center;
+      }
+
+      @media(max-width: 420px) {
+        margin-bottom: 20px;
+      }
     }
 
     &.total {
       text-align: right;
       margin-bottom: 60px;
       letter-spacing: 1.5px;
+
+      @media(max-width: 1024px) {
+        text-align: left;
+        margin-bottom: 68px;
+      }
+
+      @media(max-width: 768px) {
+        margin-bottom: 39px;
+      }
+
+      @media(max-width: 533px) {
+        text-align: center;
+      }
+
+      @media(max-width: 420px) {
+        letter-spacing: 0;
+      }
+
+      & span {
+
+        @media(max-width: 1024px) {
+          display: inline-block;
+          padding-left: 15px;
+        }
+
+        @media(max-width: 420px) {
+          padding-left: 5px;
+        }
+      }
+    }
+  }
+
+  &__amount {
+    margin-left: 30px;
+
+    @media(max-width: 768px) {
+      margin-left: 10px;
+    }
+
+    @media(max-width: 533px) {
+      margin-left: 0;
     }
   }
 }
@@ -97,8 +228,28 @@
 .amount-section {
   margin-bottom: 10px;
 
+  @media(max-width: 1024px) {
+    margin-bottom: 30px;
+  }
+
+  @media(max-width: 768px) {
+    margin-bottom: 24px;
+  }
+
+  @media(max-width: 420px) {
+    margin-bottom: 22px;
+  }
+
   &:last-of-type {
     margin-bottom: 48px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 25px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 40px;
+    }
   }
 }
 
@@ -109,6 +260,15 @@
   font-size: 22px;
   font-weight: 300;
   text-align: left;
+
+  @media(max-width: 1024px) {
+    margin-bottom: 8px;
+  }
+
+  @media(max-width: 420px) {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
 }
 
 .amount-control {
@@ -118,6 +278,10 @@
   width: 150px;
   height: 50px;
   border: 3px solid #000;
+
+  @media(max-width: 1024px) {
+    width: 175px;
+  }
 
   & button {
     font-family: 'Roboto', sans-serif;
@@ -134,7 +298,6 @@
 .number {
   all: unset;
   text-align: center;
-  padding-left: 15px;
   font-family: 'Roboto', sans-serif;
   font-size: 22px;
   font-weight: 300;
@@ -144,6 +307,20 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
+
+  @media(max-width: 1024px) {
+    justify-content: center;
+  }
+
+  @media(max-width: 768px) {
+    justify-content: flex-start;
+    position: relative;
+    left: 5px;
+  }
+
+  @media(max-width: 533px) {
+    left: 0;
+  }
 }
 
 .buy-btn {
@@ -161,6 +338,10 @@
   color: #fff;
   text-transform: capitalize;
   transition: var(--transition);
+
+  @media(max-width: 420px) {
+    font-size: 16px;
+  }
 
   &:hover {
     background-color: var(--accent-active);

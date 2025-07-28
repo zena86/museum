@@ -3,12 +3,32 @@
 
   &__title {
     margin-bottom: 75px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 51px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 40px;
+    }
   }
 
   & .picture-container {
-    height: 1960px;
+    height: 102.2vw;
     overflow-y: hidden;
     position: relative;
+
+    @media(max-width: 1024px) {
+      height: 123.5vw;
+    }
+
+    @media(max-width: 768px) {
+      height: 140.5vw;
+    }
+
+    @media(max-width: 420px) {
+      height: 151.9vw;
+    }
 
     &::after {
       content: '';
@@ -24,14 +44,29 @@
       column-count: 3;
       gap: 36px;
 
+      @media(max-width: 768px) {
+        column-count: 2;
+        gap: 24px;
+      }
+
       & .down {
         padding-top: 50px;
+
+        @media(max-width: 768px) {
+          padding-top: 0;
+        }
       }
 
       & img {
         max-width: 456px;
+        width: 100%;
+        height: auto;
         display: block;
         margin-bottom: 24px;
+
+        &:first-child {
+          padding-top: 50px;
+        }
       }
     }
   }

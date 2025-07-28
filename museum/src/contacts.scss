@@ -1,13 +1,55 @@
 .contacts {
-  margin-bottom: -3px;
+  padding-bottom: 70px;
+
+  @media(max-width: 1024px) {
+    margin-bottom: 0;
+    padding-bottom: 64px;
+  }
+
+  @media(max-width: 768px) {
+    padding-bottom: 59px;
+  }
+
+  @media(max-width: 420px) {
+    padding-bottom: 35px;
+  }
 
   &__title {
     margin-bottom: 103px;
+
+    @media(max-width: 1024px) {
+      margin-bottom: 73px;
+    }
+
+    @media(max-width: 768px) {
+      margin-bottom: 62px;
+    }
   }
 
   &__body {
     display: flex;
     justify-content: space-between;
+
+    @media(max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+
+  &__descr {
+    flex-basis: 300px;
+
+    @media(max-width: 1024px) {
+      flex-basis: 275px;
+    }
+
+    @media(max-width: 768px) {
+      flex-basis: auto;
+      margin-bottom: 23px;
+    }
+
+    @media(max-width: 420px) {
+      margin-bottom: 25px;
+    }
   }
 
   &__subtitle {
@@ -15,6 +57,20 @@
     font-family: 'Roboto', sans-serif;
     font-size: 28px;
     font-weight: 500;
+
+    @media(max-width: 1024px) {
+      font-size: 24px;
+      margin-bottom: 32px;
+    }
+
+    @media(max-width: 768px) {
+      font-size: 20px;
+      margin-bottom: 40px;
+    }
+
+    @media(max-width: 420px) {
+      font-size: 16px;
+    }
   }
 
   &__list {
@@ -27,12 +83,57 @@
       font-size: 22px;
       font-weight: 300;
 
+      @media(max-width: 1024px) {
+        font-size: 20px;
+        margin-bottom: 15px;
+      }
+
+      @media(max-width: 768px) {
+        font-size: 18px;
+      }
+
+      @media(max-width: 420px) {
+        font-size: 16px;
+      }
+
       & span {
         text-transform: lowercase;
       }
 
       & a {
         color: #000;
+      }
+    }
+  }
+
+  &__map {
+    flex-basis: calc(100% - 300px);
+    height: 100%;
+    max-width: 960px;
+    margin-left: 40px;
+
+    @media(max-width: 1024px) {
+      flex-basis: calc(100% - 275px);
+      margin-left: 25px;
+      max-width: 694px;
+      max-height: 454px;
+    }
+
+    @media(max-width: 768px) {
+      margin-left: 0;
+      margin-bottom: 30px;
+      max-width: 728px;
+    }
+
+    @media(max-width: 420px) {
+      margin-bottom: 3px;
+    }
+
+    & > .pic {
+      padding: 32.5% 0;
+
+      @media(max-width: 1024px) {
+        padding: 32.8% 0;
       }
     }
   }
