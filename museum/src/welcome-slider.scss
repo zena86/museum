@@ -1,0 +1,111 @@
+.welcome {
+  /* Убираем маркеры списка и отступы */
+  & .slick-dots {
+    all: unset; /* Сбрасывает всё — но не во всех браузерах работает идеально */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+
+    @media(max-width: 533px) {
+      gap: 10px;
+    }
+  }
+
+  /* Обнуляем стили для элементов списка */
+  & .slick-dots li {
+    all: unset;
+    display: inline-block;
+  }
+
+  /* Обнуляем стили для кнопок */
+  & .slick-dots li button {
+    all: unset; /* или ниже вручную */
+    width: auto;
+    height: auto;
+    border: none;
+    background: none;
+    padding: 0;
+    font-size: inherit;
+    cursor: pointer;
+
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    transition: var(--transition);
+
+    @media(max-width: 1024px) {
+      width: 12px;
+      height: 12px;
+    }
+
+    @media(max-width: 533px) {
+      width: 7px;
+      height: 7px;
+    }
+  }
+
+  /* Активная точка */
+  & .slick-dots li.slick-active button {
+    background-color: var(--gold-unvisited);
+
+    &:hover {
+      cursor: default;
+      background-color: var(--gold-unvisited);
+    }
+  }
+
+  /* Hover эффект */
+  & .slick-dots li button:hover {
+    cursor: pointer;
+    background-color: var(--gold-active);
+  }
+
+  & .slider-arrow {
+    width: 40px;
+    height: 40px;
+    position: relative;
+
+    @media(max-width: 533px) {
+      width: 20px;
+      height: 20px;
+    }
+
+    & svg {
+      fill: #fff;
+      transition: var(--transition);
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      @media(max-width: 533px) {
+        top: 70%;
+        transform: translate(-50%, -50%) scale(0.7);
+      }
+    }
+
+    &.right {
+      margin-left: 6px;
+
+      @media(max-width: 533px) {
+        margin-left: 10px;
+      }
+
+      & svg {
+        transform: translate(-50%, -50%) rotate(180deg);
+
+        @media(max-width: 533px) {
+          transform: translate(-50%, -50%) rotate(180deg) scale(0.7);
+        }
+      }
+    }
+
+    &:hover {
+      & > svg {
+        fill: var(--accent-active);
+      }
+    }
+  }
+}

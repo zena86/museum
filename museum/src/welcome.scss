@@ -2,7 +2,7 @@
 
   &__content {
     position: relative;
-    padding-bottom: 60px;
+    padding-bottom: 27px;
 
     @media(max-width: 768px) {
       padding-bottom: 1px;
@@ -24,6 +24,12 @@
   }
 
   &__info {
+    pointer-events: none;
+
+    & a {
+      pointer-events: auto;
+    }
+
     position: absolute;
     top: 46%;
     left: 0;
@@ -203,95 +209,13 @@
     @media(max-width: 533px) {
       margin-right: 25px;
     }
-
-    li {
-      margin-right: 25px;
-
-      @media(max-width: 533px) {
-        margin-right: 10px;
-      }
-
-      &:last-child {
-        margin-right: 0;
-      }
-    }
-
-    li {
-      width: 16px;
-      height: 16px;
-      background-color: #fff;
-      transition: var(--transition);
-
-      @media(max-width: 1024px) {
-        width: 12px;
-        height: 12px;
-      }
-
-      @media(max-width: 533px) {
-        width: 7px;
-        height: 7px;
-      }
-
-      &.active {
-        background-color: var(--gold-unvisited);
-
-        &:hover {
-          cursor: default;
-          background-color: var(--gold-unvisited);
-        }
-      }
-
-      &:hover {
-        cursor: pointer;
-        transition: var(--transition);
-        background-color: var(--accent-active);
-      }
-    }
   }
 }
 
-.slider-arrow {
-  width: 40px;
-  height: 40px;
-  position: relative;
+.slick-slider {
+  cursor: grab;
+}
 
-  @media(max-width: 533px) {
-    width: 20px;
-    height: 20px;
-  }
-
-  & svg {
-    fill: #fff;
-    transition: var(--transition);
-    position: absolute;
-    top: 55%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-
-    @media(max-width: 533px) {
-      transform: translate(-50%, -50%) scale(0.7);
-    }
-  }
-
-  &.right {
-    margin-left: 6px;
-
-    @media(max-width: 533px) {
-      margin-left: 10px;
-    }
-
-    & svg {
-      transform: translate(-50%, -50%) rotate(180deg);
-
-      @media(max-width: 533px) {
-        transform: translate(-50%, -50%) rotate(180deg) scale(0.7);
-      }
-    }
-  }
-
-  &:hover {
-    & > svg {
-      fill: var(--accent-active);
-    }
-  }
+.slick-slider:active {
+  cursor: grabbing;
 }

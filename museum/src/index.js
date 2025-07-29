@@ -12,10 +12,12 @@ import './footer.scss';
 
 import './logo.scss';
 import './menu.scss';
+import './welcome-slider.scss';
 
 import './progress.js';
 import './amount.js';
 import './burger.js';
+import './welcome-slider.js';
 
 console.log(`
   Суммарно - 160 баллов.
