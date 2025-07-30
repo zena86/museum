@@ -1,5 +1,6 @@
 import $ from 'jquery';
 import 'slick-carousel';
+
 $(function () {
   const $slider = $('.slider');
   const $current = $('.slider-count .current');

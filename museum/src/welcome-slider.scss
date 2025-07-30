@@ -108,4 +108,12 @@
       }
     }
   }
+
+  & .slick-slider {
+    cursor: grab;
+  }
+
+  & .slick-slider:active {
+    cursor: grabbing;
+  }
 }

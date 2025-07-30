@@ -41,19 +41,19 @@
   }
 
   &__big {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    // display: flex;
+    // flex-direction: column;
+    // justify-content: center;
+    // align-items: center;
     margin-bottom: 40px;
 
-    @media(max-width: 867px) {
-      margin-bottom: 20px;
-    }
+    // @media(max-width: 867px) {
+    //   margin-bottom: 20px;
+    // }
 
-    @media(max-width: 420px) {
-      margin-bottom: 40px;
-    }
+    // @media(max-width: 420px) {
+    //   margin-bottom: 40px;
+    // }
   }
 
   &__wrap {
@@ -450,40 +450,40 @@
   }
 
   &__bullets {
-    display: flex;
+    //display: flex;
 
     & li {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background-color: var(--inactive);
-      margin: 0 10px;
-      transition: var(--transition);
+      // width: 12px;
+      // height: 12px;
+      // border-radius: 50%;
+      // background-color: var(--inactive);
+      // margin: 0 10px;
+      // transition: var(--transition);
 
-      @media(max-width: 768px) {
-        width: 10px;
-        height: 10px;
-      }
+      // @media(max-width: 768px) {
+      //   width: 10px;
+      //   height: 10px;
+      // }
 
-      @media(max-width: 420px) {
-        width: 8px;
-        height: 8px;
-      }
+      // @media(max-width: 420px) {
+      //   width: 8px;
+      //   height: 8px;
+      // }
 
-      &.active {
-        background-color: var(--bullet);
+      // &.active {
+      //   background-color: var(--bullet);
 
-        &:hover {
-          cursor: default;
-          background-color: var(--bullet);
-        }
-      }
+      //   &:hover {
+      //     cursor: default;
+      //     background-color: var(--bullet);
+      //   }
+      // }
 
-      &:hover {
-        cursor: pointer;
-        transition: var(--transition);
-        background-color: var(--accent);
-      }
+      // &:hover {
+      //   cursor: pointer;
+      //   transition: var(--transition);
+      //   background-color: var(--accent);
+      // }
     }
   }
 
@@ -507,7 +507,11 @@
 
     &.right {
       & svg {
-        transform: translate(-50%, -50%) rotate(180deg) scale(0.7);
+        transform: translate(-50%, -50%) rotate(180deg);
+
+        @media(max-width: 420px) {
+          transform: translate(-50%, -50%) rotate(180deg) scale(0.7);
+        }
       }
     }
 
@@ -518,7 +522,7 @@
     }
   }
 
-  & .ellipsis {
-    width: 233px;
-  }
+  // & .ellipsis {
+  //   width: 233px;
+  // }
 }
