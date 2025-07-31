@@ -14,12 +14,14 @@ import './logo.scss';
 import './menu.scss';
 import './welcome-slider.scss';
 import './video-slider.scss';
+import './map.scss';
 
 import './progress.js';
 import './amount.js';
 import './burger.js';
 import './welcome-slider.js';
 import './video-slider.js';
+import './map.js';
 
 console.log(`
   Суммарно - 160 баллов.
