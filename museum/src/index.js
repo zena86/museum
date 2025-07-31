@@ -14,6 +14,7 @@ import './logo.scss';
 import './menu.scss';
 import './welcome-slider.scss';
 import './video-slider.scss';
+import './explore-slider.scss'
 import './map.scss';
 
 import './progress.js';
@@ -21,6 +22,7 @@ import './amount.js';
 import './burger.js';
 import './welcome-slider.js';
 import './video-slider.js';
+import './explore-slider.js';
 import './map.js';
 
 console.log(`
