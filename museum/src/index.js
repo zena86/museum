@@ -16,6 +16,7 @@ import './welcome-slider.scss';
 import './video-slider.scss';
 import './explore-slider.scss'
 import './map.scss';
+import './video-custom.scss';
 
 import './progress.js';
 import './amount.js';
@@ -25,6 +26,7 @@ import './video-slider.js';
 import './explore-slider.js';
 import './map.js';
 import './tickets.js';
+import './video-custom.js';
 
 // console.log(`
 //   Суммарно - 160 баллов.

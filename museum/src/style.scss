@@ -10,6 +10,9 @@
   --bullet: #333333;
   --inactive: #999999;
   --transition: all 0.5s ease;
+  --progress-percent: 0;
+  --loud-percent: 50%;
+  --thumb: 15px;
 }
 
 @font-face {
@@ -64,6 +67,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  //border: 1px solid red;
 }
 
 fieldset {

@@ -1,0 +1,44 @@
+.pause-icon,
+.icon-sound-off {
+  display: none;
+}
+
+.video-container {
+  position: relative;
+}
+
+// .big-start {
+//   position: absolute;
+//   top: 50%;
+//   left: 50%;
+//   transform: translate(-50%, -50%);
+
+//   & svg {
+//     position: relative;
+//     transition: var(--transition);
+//     fill: #fff;
+//     z-index: 10;
+
+//     @media(max-width: 1024px) {
+//       transform: scale(0.7);
+//     }
+
+//     @media(max-width: 768px) {
+//       transform: scale(1);
+//       width: 80px;
+//       height: 80px;
+//     }
+
+//     @media(max-width: 420px) {
+//       width: 50px;
+//       height: 50px;
+//     }
+//   }
+// }
+
+// .big-start:hover {
+//   & svg {
+//     transition: var(--transition);
+//     fill: var(--accent-active);
+//   }
+// }

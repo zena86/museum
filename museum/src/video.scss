@@ -247,6 +247,7 @@
   }
 
   &__controlls {
+    display: none;
     height: 86px;
     background-color: #000;
     display: flex;
@@ -273,6 +274,7 @@
     }
 
     & button {
+      width: 31px;
 
       &.start, &.volume, &.fullscreen {
         & svg {
@@ -361,7 +363,7 @@
     }
 
     &.long {
-      background: linear-gradient(to right, var(--accent) 0%, var(--accent) 54%, var(--gray) 54%, var(--gray) 100%);
+      background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--progress-percent), var(--gray) var(--progress-percent), var(--gray) 100%);
       flex-grow: 1;
       max-width: 929px;
       width: 100%;
@@ -379,7 +381,7 @@
     }
 
     &.short {
-      background: linear-gradient(to right, var(--accent) 0%, var(--accent) 44%, var(--gray) 44%, var(--gray) 100%);
+      background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--loud-percent), var(--gray) var(--loud-percent), var(--gray) 100%);
       width: 155px;
 
       @media(max-width: 768px) {
@@ -396,21 +398,21 @@
   }
 
   &__progress::-webkit-slider-thumb {
-    width: 15px;
-    height: 15px;
+    width: var(--thumb);
+    height: var(--thumb);
     border-radius: 50%;
     -webkit-appearance: none;
     cursor: ew-resize;
     background: #fff;
 
     @media(max-width: 1024px) {
-      width: 13px;
-      height: 13px;
+      width: calc(var(--thumb) - 2px);
+      height: calc(var(--thumb) - 2px);
     }
 
     @media(max-width: 420px) {
-      width: 10px;
-      height: 10px;
+      width: calc(var(--thumb) - 5px);
+      height: calc(var(--thumb) - 5px);
     }
   }
 
