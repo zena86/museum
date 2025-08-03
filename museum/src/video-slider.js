@@ -7,10 +7,29 @@ $(function () {
   slidesToScroll: 1,
   arrows: true,
   fade: true,
-  asNavFor: '.slider-nav'
+  asNavFor: '.slider-nav',
+  draggable: false,
+  swipe: false,
+  touchMove: false,
 });
 
   $('.slider-nav').slick({
+    onAfterChange: function(slick, currentSlide){
+      // Останавливаем видео в предыдущем слайде
+      $(this).find('.slick-slide.slick-active iframe').each(function() {
+        var iframe = $(this).get(0);
+        var src = iframe.src;
+        iframe.src = src; // перезаписываем src, чтобы остановить видео
+      });
+
+      // Запускаем видео в текущем слайде
+      $(this).find('.slick-slide.slick-active iframe').each(function() {
+        $(this).attr('src', $(this).attr('src')); // перезапускаем src, чтобы запустить видео
+      });
+    },
+    draggable: false,
+    swipe: false,
+    touchMove: false,
     slidesToShow: 3,
     slidesToScroll: 1,
     asNavFor: '.slider-for',
@@ -45,4 +64,30 @@ $(function () {
   });
 });
 
+$('.slider-for').on('beforeChange', function (event, slick, currentSlide, nextSlide) {
+  const currentSlideElement = slick.$slides.get(currentSlide);
+  const videos = currentSlideElement.querySelectorAll('video');
+
+  videos.forEach(video => {
+    if (!video.paused) {
+      video.pause();
+    }
+  });
+});
+
+$('.slider-nav').on('beforeChange', function (event, slick, currentSlide, nextSlide) {
+  const currentSlideElement = $(slick.$slides[currentSlide]);
+  const iframe = currentSlideElement.find('iframe.youtube-player').get(0);
+
+  if (iframe && iframe.contentWindow) {
+    iframe.contentWindow.postMessage(
+      JSON.stringify({
+        event: 'command',
+        func: 'pauseVideo',
+        args: [],
+      }),
+      '*'
+    );
+  }
+});
 
