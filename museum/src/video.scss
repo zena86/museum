@@ -41,19 +41,7 @@
   }
 
   &__big {
-    // display: flex;
-    // flex-direction: column;
-    // justify-content: center;
-    // align-items: center;
     margin-bottom: 40px;
-
-    // @media(max-width: 867px) {
-    //   margin-bottom: 20px;
-    // }
-
-    // @media(max-width: 420px) {
-    //   margin-bottom: 40px;
-    // }
   }
 
   &__wrap {
@@ -80,42 +68,6 @@
         height: 175px;
       }
     }
-
-    // & button {
-    //   position: absolute;
-    //   top: 50%;
-    //   left: 50%;
-    //   transform: translate(-50%, -50%);
-
-    //   & svg {
-    //     position: relative;
-    //     transition: var(--transition);
-    //     fill: #fff;
-    //     z-index: 10;
-
-    //     @media(max-width: 1024px) {
-    //       transform: scale(0.7);
-    //     }
-
-    //     @media(max-width: 768px) {
-    //       transform: scale(1);
-    //       width: 80px;
-    //       height: 80px;
-    //     }
-
-    //     @media(max-width: 420px) {
-    //       width: 50px;
-    //       height: 50px;
-    //     }
-    //   }
-    // }
-
-    // & button:hover {
-    //   & svg {
-    //     transition: var(--transition);
-    //     fill: var(--accent-active);
-    //   }
-    // }
   }
 
   &__box {
@@ -434,10 +386,6 @@
       margin-bottom: 10px;
     }
 
-    // @media(max-width: 767px) {
-    //   justify-content: space-between;
-    // }
-
     @media(max-width: 420px) {
       margin-bottom: 30px;
     }
@@ -522,8 +470,4 @@
       }
     }
   }
-
-  // & .ellipsis {
-  //   width: 233px;
-  // }
 }
