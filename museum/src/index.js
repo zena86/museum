@@ -27,6 +27,7 @@ import './explore-slider.js';
 import './map.js';
 import './tickets.js';
 import './video-custom.js';
+import './gallery.js';
 
 // console.log(`
 //   Суммарно - 160 баллов.
