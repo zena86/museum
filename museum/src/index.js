@@ -33,6 +33,7 @@ import './video-custom.js';
 import './gallery.js';
 import './popup.js';
 import './validation.js';
+import './popup-form.js';
 
 
 // console.log(`

@@ -1,17 +1,126 @@
 .popup__content {
   border: 1px solid red;
   padding: 70px;
+
+    & ul {
+      margin-bottom: 15px;
+
+      &.output__entry {
+        border-bottom: 2px solid var(--accent);
+        margin-bottom: 2px;
+
+        li {
+          font-family: "Roboto", sans-serif;
+          font-weight: 400;
+          font-size: 22px;
+          display: flex;
+          justify-content: space-between;
+        }
+      }
+
+    & li {
+      display: block;
+      margin-bottom: 5px;
+      font-family: "Roboto", sans-serif;
+      font-weight: 300;
+      line-height: 1.2;
+      font-size: 18px;
+    }
+  }
 }
 
 .popup__body {
   display: flex;
+  justify-content: center;
   border: 1px solid blue;
 
-  & .popup__section {
-    flex-basis: 50%;
+  & .popup__section.left {
+    max-width: 400px;
+    margin-right: 40px;
+  }
+
+  & .popup__section.right {
+    flex-grow: 1;
+    max-width: 530px;
+    border: 1px solid var(--bg);
+    padding: 25px 30px;
+
+    & fieldset {
+      width: 100%;
+    }
+  }
+}
+
+.popup__title {
+  font-family: "Forum", serif;
+  font-size: 50px;
+  font-weight: 400;
+  color: var(--accent-active);
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.popup__subtitle {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 70px;
+
+  &.underline-title {
+
+    &::after {
+      top: 30px;
+    }
+  }
+}
+
+.output__title {
+  font-family: "Roboto", sans-serif;
+  color: #272727;
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 2px;
+
+  & .output__subtitle {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: var(--accent);
+    font-size: 22px;
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+
+.output__amount {
+  display: inline-block;
+  background-color: var(--bg);
+  color: #fff;
+  border-radius: 2px;
+  padding: 1px 7px;
+  margin-bottom: 7px;
+}
+
+.output__total {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  color: var(--bg);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+
+  & .total-label {
+    font-weight: 400;
   }
 }
 
 .form-group {
   margin-bottom: 20px;
+}
+
+.popup-btn.btn.primary {
+  border-radius: 0;
+  padding: 10px 85px;
+  display: block;
+  margin: 10px 0 0 auto;
 }

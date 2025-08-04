@@ -966,7 +966,7 @@
                                     <span class="amount-title">Basic 18+</span>
                                     <div class="amount-control">
                                         <button type="button" class="step-down amount-btn">&ndash;</button>
-                                        <input type="number" min="0" max="20" value="0" readonly name="basic"
+                                        <input type="number" min="0" max="9999" value="0" readonly name="basic"
                                             class="number" aria-labelledby="Amount tickets">
                                         <button type="button" class="step-up amount-btn">+</button>
                                     </div>
@@ -975,7 +975,7 @@
                                     <span class="amount-title">Senior 65+</span>
                                     <div class="amount-control">
                                         <button type="button" class="step-down amount-btn">&ndash;</button>
-                                        <input type="number" min="0" max="20" value="0" readonly name="senior"
+                                        <input type="number" min="0" max="9999" value="0" readonly name="senior"
                                             class="number" aria-labelledby="Amount tickets">
                                         <button type="button" class="step-up amount-btn">+</button>
                                     </div>
@@ -993,9 +993,9 @@
                 <button class="close-btn" id="closeForm">×</button>
                 <div class="popup__content">
                     <form action="" id="popup-form" class="popup__body">
-                        <div class="popup__section">
-                            <h2>Booking tickets XXX</h2>
-                            <div class="popup__subtitle">Tour to Louvre</div>
+                        <div class="popup__section left">
+                            <h2 class="popup__title">Booking tickets</h2>
+                            <div class="popup__subtitle underline-title">Tour to Louvre</div>
                             <div class="popup__when">
                                 <div class="form-group">
                                     <label for="input-date">Date</label>
@@ -1003,7 +1003,50 @@
                                 </div>
                                 <div class="form-group">
                                     <label for="input-time">Time:</label>
-                                    <input type="time" name="input-time" id="input-time" class="editable" required />
+                                    <select id="input-time" name="input-time" required>
+                                        <option value="">-- Select time --</option>
+                                        <option value="09:00">09:00</option>
+                                        <option value="09:30">09:30</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="10:30">10:30</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="11:30">11:30</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="15:30">15:30</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="16:30">16:30</option>
+                                        <option value="17:00">17:00</option>
+                                        <option value="17:30">17:30</option>
+                                        <option value="18:00">18:00</option>
+                                    </select>
+                                    <!-- <input type="time" name="input-time" id="input-time" class="editable" list="time-options" required />
+                                    <datalist id="time-options">
+                                        <option value="09:00">
+                                        <option value="09:30">
+                                        <option value="10:00">
+                                        <option value="10:30">
+                                        <option value="11:00">
+                                        <option value="11:30">
+                                        <option value="12:00">
+                                        <option value="12:30">
+                                        <option value="13:00">
+                                        <option value="13:30">
+                                        <option value="14:00">
+                                        <option value="14:30">
+                                        <option value="15:00">
+                                        <option value="15:30">
+                                        <option value="16:00">
+                                        <option value="16:30">
+                                        <option value="17:00">
+                                        <option value="17:30">
+                                        <option value="18:00">
+                                    </datalist> -->
                                 </div>
                             </div>
                             <div class="form-group">
@@ -1038,29 +1081,42 @@
                                 <legend>Entry ticket</legend>
 
                                 <div class="form-group">
-                                    <label for="input-basic">Basic 18+ (20 €):</label>
+                                    <label for="input-basic">Basic 18+ (<span id="label-basicPrice">20</span> €):</label>
                                     <input type="number" name="input-basic" id="input-basic" min="0" value="0" required />
                                 </div>
 
                                 <div class="form-group">
-                                    <label for="input-senior">Senior 65+ (10 €):</label>
+                                    <label for="input-senior">Senior 65+ (<span id="label-seniorPrice">10</span> €):</label>
                                     <input type="number" name="input-senior" id="input-senior" min="0" value="0" />
                                 </div>
                             </fieldset>
                         </div>
-                        <div class="popup__section">
+                        <div class="popup__section right">
                             <fieldset>
-                                <legend>Overview <span>Tour to Louvre</span></legend>
+                                <legend class="output__title">Overview <span class="output__subtitle">Tour to Louvre</span></legend>
                                 <output>
-                                    <p><strong>Date:</strong> <span id="output-date">Friday, August 19</span></p>
-                                    <p><strong>Time:</strong> <span id="output-time">16 : 30</span></p>
-                                    <p><strong>Type:</strong> <span id="output-type">Temporary exhibition</span></p>
-                                    <p><span>2</span> Basic (20 €): <span>40</span> €</p>
-                                    <p><span>2</span> Senior (10 €): <span>20</span> €</p>
-                                    <p><strong>Total:</strong> <span>60</span> €</p>
+                                    <ul>
+                                        <li><strong>Date:</strong> <span id="output-date">Friday, August 19</span></li>
+                                        <li><strong>Time:</strong> <span id="output-time">16 : 30</span></li>
+                                        <li><strong>Type:</strong> <span id="output-type">Temporary exhibition</span></li>
+                                    </ul>
+                                    <ul class="output__entry">
+                                        <li>
+                                            <span><span id="output-basicAmount" class="output__amount">0</span> Basic (<span id="output-basicPrice">20</span> €)</span>
+                                            <span><span id="output-basicSum">0</span> €</span>
+                                        </li>
+                                        <li>
+                                            <span><span id="output-seniorAmount" class="output__amount">0</span> Senior (<span id="output-seniorPrice">10</span> €)</span>
+                                            <span><span id="output-seniorSum">0</span> €</span>
+                                        </li>
+                                    </ul>
+                                    <p class="output__total">
+                                        <span class="total-label">Total:</span>
+                                        <span><span><span id="output-total">60</span> €</span>
+                                    </p>
                                 </output>
                             </fieldset>
-                            <button type="submit">Book</button>
+                            <button type="submit" class="popup-btn btn primary">Book</button>
                         </div>
                     </form>
                 </div>

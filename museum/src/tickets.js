@@ -19,7 +19,7 @@ function handleFormSubmit(e) {
   updateResult();
 
   const data = serializeForm(applicantForm);
-  console.log(data);
+  // console.log(data);
 }
 
 const applicantForm = document.getElementById('tickets-form');
@@ -56,7 +56,7 @@ function updateResult() {
   const basic = basicValue.valueAsNumber;
   const senior = seniorValue.valueAsNumber;
   total.value = basic*price + senior*(price/2);
-  const sum = total.value;
+  //const sum = total.value;
 
   localStorage.setItem('ticketData', JSON.stringify({
     type: checkedType,
