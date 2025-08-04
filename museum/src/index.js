@@ -19,6 +19,7 @@ import './map.scss';
 import './video-custom.scss';
 import './popup.scss';
 import './popup-content.scss';
+import './validation.scss';
 
 import './progress.js';
 import './amount.js';
@@ -31,6 +32,7 @@ import './tickets.js';
 import './video-custom.js';
 import './gallery.js';
 import './popup.js';
+import './validation.js';
 
 
 // console.log(`

@@ -309,7 +309,7 @@
                             <div class="slide-item">
                                 <div class="video-container">
                                     <div class="playback-rate-indicator">1×</div>
-                                    <div class="video-wrapper video-container">
+                                    <div class="video-wrapper video-container2">
                                         <video width="1440" height="650" class="custom-video" allow="compute-pressure" poster="assets/img/video-poster0.jpg">
                                             <source src="assets/video/video0.mp4" type="video/mp4">
                                         </video>
@@ -417,7 +417,8 @@
                             </div>
                             <div class="slide-item">
                                 <div class="video-container">
-                                    <div class="video-wrapper video-container">
+                                    <div class="playback-rate-indicator">1×</div>
+                                    <div class="video-wrapper video-container2">
                                         <video width="1440" height="650" class="custom-video" allow="compute-pressure" poster="assets/img/video-poster1.jpg">
                                             <source src="assets/video/video1.mp4" type="video/mp4">
                                         </video>
@@ -525,7 +526,8 @@
                             </div>
                             <div class="slide-item">
                                 <div class="video-container">
-                                    <div class="video-wrapper video-container">
+                                    <div class="playback-rate-indicator">1×</div>
+                                    <div class="video-wrapper video-container2">
                                         <video width="1440" height="650" class="custom-video" allow="compute-pressure" poster="assets/img/video-poster2.jpg">
                                             <source src="assets/video/video2.mp4" type="video/mp4">
                                         </video>
@@ -633,7 +635,8 @@
                             </div>
                             <div class="slide-item">
                                 <div class="video-container">
-                                    <div class="video-wrapper video-container">
+                                    <div class="playback-rate-indicator">1×</div>
+                                    <div class="video-wrapper video-container2">
                                         <video width="1440" height="650" class="custom-video" allow="compute-pressure" poster="assets/img/video-poster3.jpg">
                                             <source src="assets/video/video3.mp4" type="video/mp4">
                                         </video>
@@ -741,7 +744,8 @@
                             </div>
                             <div class="slide-item">
                                 <div class="video-container">
-                                    <div class="video-wrapper video-container">
+                                    <div class="playback-rate-indicator">1×</div>
+                                    <div class="video-wrapper video-container2">
                                         <video width="1440" height="650" class="custom-video" allow="compute-pressure" poster="assets/img/video-poster4.jpg">
                                             <source src="assets/video/video4.mp4" type="video/mp4">
                                         </video>
@@ -995,31 +999,34 @@
                             <div class="popup__when">
                                 <div class="form-group">
                                     <label for="input-date">Date</label>
-                                    <input type="date" name="input-date" id="input-date" required />
+                                    <input type="date" name="input-date" id="input-date" class="editable" required />
                                 </div>
                                 <div class="form-group">
                                     <label for="input-time">Time:</label>
-                                    <input type="time" name="input-time" id="input-time" required />
+                                    <input type="time" name="input-time" id="input-time" class="editable" required />
                                 </div>
                             </div>
                             <div class="form-group">
                                 <label for="input-name">Name</label>
-                                <input type="text" name="input-name" id="input-name" required />
+                                <input type="text" name="input-name" id="input-name" class="editable" required />
+                                <span class="error-message" id="name-error"></span>
                             </div>
 
                             <div class="form-group">
                                 <label for="input-email">E-mail</label>
-                                <input type="email" name="input-email" id="input-email" required />
+                                <input type="email" name="input-email" id="input-email" class="editable" required />
+                                <span class="error-message" id="email-error"></span>
                             </div>
 
                             <div class="form-group">
                                 <label for="input-phone">Phone</label>
-                                <input type="tel" name="input-phone" id="input-phone" required />
+                                <input type="tel" name="input-phone" id="input-phone" class="editable" required />
+                                <span class="error-message" id="phone-error"></span>
                             </div>
 
                             <div class="form-group">
                                 <label for="input-type">Ticket Type:</label>
-                                <select name="input-type" id="input-type" required>
+                                <select name="input-type" id="input-type" class="editable" required>
                                     <option value="">Select type</option>
                                     <option value="permanent">Permanent exhibition</option>
                                     <option value="temporary">Temporary exhibition</option>

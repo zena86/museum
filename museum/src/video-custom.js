@@ -25,8 +25,12 @@ if (supportsVideo) {
       const iconSoundOff = mute.querySelector(".icon-sound-off");
       const volumeRange = videoContainer.querySelector(".volume-range");
       const fullscreen = videoContainer.querySelector(".fullscreen");
-      const iconFullscreenEnter = fullscreen.querySelector(".icon-fullscreen-enter");
-      const iconFullscreenExit = fullscreen.querySelector(".icon-fullscreen-exit");
+      const iconFullscreenEnter = fullscreen.querySelector(
+        ".icon-fullscreen-enter"
+      );
+      const iconFullscreenExit = fullscreen.querySelector(
+        ".icon-fullscreen-exit"
+      );
 
       function togglePlayPause() {
         if (video.paused || video.ended) {
@@ -66,10 +70,12 @@ if (supportsVideo) {
 
       progress.addEventListener("click", (e) => {
         const rect = progress.getBoundingClientRect();
-        const thumb = window.getComputedStyle(video).getPropertyValue('--thumb');
+        const thumb = window
+          .getComputedStyle(video)
+          .getPropertyValue("--thumb");
         const thumbSize = Number.parseInt(thumb);
         const percent1 = (e.clientX - rect.left) / rect.width;
-        const correctedX = (percent1 * 2 - 1) * thumbSize / 2;
+        const correctedX = ((percent1 * 2 - 1) * thumbSize) / 2;
         const percent2 = (e.clientX + correctedX - rect.left) / rect.width;
         const timePosition = video.duration * percent2;
         video.currentTime = timePosition;
@@ -84,7 +90,10 @@ if (supportsVideo) {
           video.volume = 0.5;
           volumeRange.value = 50;
         }
-        volumeRange.setAttribute("style", `--loud-percent: ${volumeRange.value}%`);
+        volumeRange.setAttribute(
+          "style",
+          `--loud-percent: ${volumeRange.value}%`
+        );
         updateMuteUI();
       });
 
@@ -130,7 +139,7 @@ if (supportsVideo) {
             videoContainer.requestFullscreen().catch((err) => {
               console.warn("Failed to enter fullscreen:", err);
             });
-          setFullscreenData(true);
+            setFullscreenData(true);
           }
         }
       }
@@ -153,44 +162,60 @@ if (supportsVideo) {
           isSeeking = false;
         }
       });
+    });
 
-      document.addEventListener("keydown", (e) => {
-        if (e.code === 'Space') {
-          e.preventDefault();
-          togglePlayPause();
+    function showPlaybackRateIndicator(video, rate) {
+      const container = video.closest(".video-container");
+      const rateIndicator = container?.querySelector(
+        ".playback-rate-indicator"
+      );
+      if (!rateIndicator) return;
+
+      rateIndicator.textContent = `${rate.toFixed(2)}×`;
+      rateIndicator.style.opacity = "1";
+
+      clearTimeout(rateIndicator._timeout);
+      rateIndicator._timeout = setTimeout(() => {
+        rateIndicator.style.opacity = "0";
+      }, 800);
+    }
+
+    document.addEventListener("keydown", (e) => {
+
+      if (e.target && e.target.classList.contains('editable'))
+        return;
+
+      const currentSlide = document.querySelector(
+        ".slider-for .slick-slide.slick-current.slick-active"
+      );
+      const video = currentSlide?.querySelector("video");
+
+      if (!video) return;
+
+      if (e.code === "Space") {
+        e.preventDefault();
+        if (video.paused || video.ended) {
+          video.play();
+        } else {
+          video.pause();
         }
+      }
 
-        if (e.code === 'KeyM') {
-          e.preventDefault();
-          mute.click();
-        }
+      if (e.code === "KeyM") {
+        e.preventDefault();
+        video.muted = !video.muted;
+      }
 
-        if (e.shiftKey && e.code === 'Comma') {
-          e.preventDefault();
-          video.playbackRate = Math.min(video.playbackRate + 0.25, 5);
-          showPlaybackRateIndicator(video.playbackRate);
-        }
+      if (e.shiftKey && e.code === "Comma") {
+        e.preventDefault();
+        video.playbackRate = Math.min(video.playbackRate + 0.25, 5);
+        showPlaybackRateIndicator(video, video.playbackRate);
+      }
 
-        if (e.shiftKey && e.code === 'Period') {
-          e.preventDefault();
-          video.playbackRate = Math.max(video.playbackRate - 0.25, 0.25);
-          showPlaybackRateIndicator(video.playbackRate);
-        }
-      });
-
-      const rateIndicator = videoContainer.querySelector('.playback-rate-indicator');
-      let rateTimeout;
-
-      function showPlaybackRateIndicator(rate) {
-        if (!rateIndicator) return;
-
-        rateIndicator.textContent = `${rate.toFixed(2)}×`;
-        rateIndicator.style.opacity = '1';
-
-        clearTimeout(rateTimeout);
-        rateTimeout = setTimeout(() => {
-          rateIndicator.style.opacity = '0';
-        }, 800);
+      if (e.shiftKey && e.code === "Period") {
+        e.preventDefault();
+        video.playbackRate = Math.max(video.playbackRate - 0.25, 0.25);
+        showPlaybackRateIndicator(video, video.playbackRate);
       }
     });
   });
