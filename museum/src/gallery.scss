@@ -74,7 +74,7 @@
   & .gallery-item {
     opacity: 0;
     transform: translateY(40px) scale(0.8);
-    transition: opacity 0.6s ease, transform 0.6s ease; 
+    transition: opacity 0.6s ease, transform 0.6s ease;
 
     &.visible {
       opacity: 1;

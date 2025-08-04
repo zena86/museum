@@ -962,7 +962,7 @@
                                     <span class="amount-title">Basic 18+</span>
                                     <div class="amount-control">
                                         <button type="button" class="step-down amount-btn">&ndash;</button>
-                                        <input type="number" min="0" max="20" value="1" readonly name="basic"
+                                        <input type="number" min="0" max="20" value="0" readonly name="basic"
                                             class="number" aria-labelledby="Amount tickets">
                                         <button type="button" class="step-up amount-btn">+</button>
                                     </div>
@@ -971,7 +971,7 @@
                                     <span class="amount-title">Senior 65+</span>
                                     <div class="amount-control">
                                         <button type="button" class="step-down amount-btn">&ndash;</button>
-                                        <input type="number" min="0" max="20" value="1" readonly name="senior"
+                                        <input type="number" min="0" max="20" value="0" readonly name="senior"
                                             class="number" aria-labelledby="Amount tickets">
                                         <button type="button" class="step-up amount-btn">+</button>
                                     </div>
@@ -980,9 +980,83 @@
                         </div>
                         <div class="tickets__subtitle total">Total €<output name="total">30</output></div>
                         <div class="btn-container">
-                            <button type="submit" class="buy-btn">Buy now</ф>
+                            <button type="submit" class="buy-btn">Buy now</button>
                         </div>
-                    </div>
+                    </form>
+                </div>
+                <div class="overlay" id="overlay"></div>
+                <div class="slide-form" id="slideForm">
+                <button class="close-btn" id="closeForm">×</button>
+                <div class="popup__content">
+                    <form action="" id="popup-form" class="popup__body">
+                        <div class="popup__section">
+                            <h2>Booking tickets XXX</h2>
+                            <div class="popup__subtitle">Tour to Louvre</div>
+                            <div class="popup__when">
+                                <div class="form-group">
+                                    <label for="input-date">Date</label>
+                                    <input type="date" name="input-date" id="input-date" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="input-time">Time:</label>
+                                    <input type="time" name="input-time" id="input-time" required />
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="input-name">Name</label>
+                                <input type="text" name="input-name" id="input-name" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="input-email">E-mail</label>
+                                <input type="email" name="input-email" id="input-email" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="input-phone">Phone</label>
+                                <input type="tel" name="input-phone" id="input-phone" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="input-type">Ticket Type:</label>
+                                <select name="input-type" id="input-type" required>
+                                    <option value="">Select type</option>
+                                    <option value="permanent">Permanent exhibition</option>
+                                    <option value="temporary">Temporary exhibition</option>
+                                    <option value="combined">Combined Admission</option>
+                                </select>
+                            </div>
+
+                            <fieldset>
+                                <legend>Entry ticket</legend>
+
+                                <div class="form-group">
+                                    <label for="input-basic">Basic 18+ (20 €):</label>
+                                    <input type="number" name="input-basic" id="input-basic" min="0" value="0" required />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="input-senior">Senior 65+ (10 €):</label>
+                                    <input type="number" name="input-senior" id="input-senior" min="0" value="0" />
+                                </div>
+                            </fieldset>
+                        </div>
+                        <div class="popup__section">
+                            <fieldset>
+                                <legend>Overview <span>Tour to Louvre</span></legend>
+                                <output>
+                                    <p><strong>Date:</strong> <span id="output-date">Friday, August 19</span></p>
+                                    <p><strong>Time:</strong> <span id="output-time">16 : 30</span></p>
+                                    <p><strong>Type:</strong> <span id="output-type">Temporary exhibition</span></p>
+                                    <p><span>2</span> Basic (20 €): <span>40</span> €</p>
+                                    <p><span>2</span> Senior (10 €): <span>20</span> €</p>
+                                    <p><strong>Total:</strong> <span>60</span> €</p>
+                                </output>
+                            </fieldset>
+                            <button type="submit">Book</button>
+                        </div>
+                    </form>
+                </div>
                 </div>
             </div>
         </section>
@@ -1000,17 +1074,9 @@
                             <li><span>Mail:</span> <a href="mailto:info@louvre.fr">info@louvre.fr</a></li>
                         </ul>
                     </div>
-                    <!-- <div class="contacts__map">
-                        <div class="pic">
-                            <img src="assets/img/map.jpg" alt="map" width="960" height="620">
-                        </div>
-                    </div> -->
-
                     <div class="contacts__map">
                         <div class="pic">
-                            <!-- <div class="img"> -->
-                                <div id="map"></div>
-                            <!-- </div> -->
+                            <div id="map"></div>
                         </div>
                     </div>
                 </div>

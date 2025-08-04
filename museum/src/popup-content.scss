@@ -1,0 +1,17 @@
+.popup__content {
+  border: 1px solid red;
+  padding: 70px;
+}
+
+.popup__body {
+  display: flex;
+  border: 1px solid blue;
+
+  & .popup__section {
+    flex-basis: 50%;
+  }
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
