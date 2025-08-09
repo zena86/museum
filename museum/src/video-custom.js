@@ -61,7 +61,6 @@ if (supportsVideo) {
       updatePlayPauseUI();
 
       function seekVideoByEvent(e) {
-        console.log("seekVideoByEvent");
         const rect = progress.getBoundingClientRect();
         const thumb = window
           .getComputedStyle(video)
@@ -71,7 +70,6 @@ if (supportsVideo) {
         const correctedX = ((percent1 * 2 - 1) * thumbSize) / 2;
         const percent2 = (e.clientX + correctedX - rect.left) / rect.width;
         const timePosition = video.duration * percent2;
-        console.log(`timePosition ${timePosition}`);
         video.currentTime = timePosition;
       }
 
@@ -85,16 +83,6 @@ if (supportsVideo) {
 
       progress.addEventListener("click", (e) => {
         seekVideoByEvent(e);
-        // const rect = progress.getBoundingClientRect();
-        // const thumb = window
-        //   .getComputedStyle(video)
-        //   .getPropertyValue("--thumb");
-        // const thumbSize = Number.parseInt(thumb);
-        // const percent1 = (e.clientX - rect.left) / rect.width;
-        // const correctedX = ((percent1 * 2 - 1) * thumbSize) / 2;
-        // const percent2 = (e.clientX + correctedX - rect.left) / rect.width;
-        // const timePosition = video.duration * percent2;
-        // video.currentTime = timePosition;
       });
 
       progress.addEventListener("pointerdown", (e) => {
@@ -114,16 +102,6 @@ if (supportsVideo) {
           seekVideoByEvent(e);
         }
       });
-
-      // progress.addEventListener("mousedown", () => {
-      //   isSeeking = true;
-      // });
-
-      // document.addEventListener("mouseup", () => {
-      //   if (isSeeking) {
-      //     isSeeking = false;
-      //   }
-      // });
 
       progress.addEventListener("mousedown", (e) => {
         isSeeking = true;
