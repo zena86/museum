@@ -78,3 +78,34 @@ $('.slider-nav').on('beforeChange', function (event, slick, currentSlide, nextSl
   }
 });
 
+
+
+let players = [];
+
+window.onYouTubeIframeAPIReady = function() {
+
+  $('.youtube-player').each((index, iframe) => {
+    players[index] = new YT.Player(iframe, {
+      events: {
+        'onStateChange': onPlayerStateChange
+      }
+    });
+  });
+};
+
+function onPlayerStateChange(event) {
+  const player = event.target;
+  const playerIndex = players.findIndex(p => p === player);
+
+  if (event.data === YT.PlayerState.PLAYING) {
+
+    players.forEach((p, index) => {
+      if (index !== playerIndex && p.getPlayerState() === YT.PlayerState.PLAYING) {
+        p.pauseVideo();
+      }
+    });
+  }
+}
+
+onYouTubeIframeAPIReady();
+
