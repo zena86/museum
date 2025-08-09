@@ -100,9 +100,15 @@ function updateDataAndOverview() {
   localStorage.setItem('ticketData', JSON.stringify(data));
 
   fillOverview(data);
+
+  const savedData = localStorage.getItem('ticketData');
+  if (savedData) {
+    const newData = JSON.parse(savedData);
+    const event = new CustomEvent('ticketDataChanged', { detail: newData });
+    window.dispatchEvent(event);
+  }
 }
 
 document.getElementById('input-basic').addEventListener('input', updateDataAndOverview);
 document.getElementById('input-senior').addEventListener('input', updateDataAndOverview);
 document.getElementById('input-type').addEventListener('change', updateDataAndOverview);
-

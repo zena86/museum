@@ -82,7 +82,25 @@ function restoreFromLocalStorage() {
   seniorValue.value = data.senior;
 }
 
+function restoreFromLocalStorageData(data) {
+  if (!data) return;
+
+  const selectedRadio = Array.from(radios).find(r => r.value === data.type);
+  if (selectedRadio) {
+    selectedRadio.checked = true;
+  }
+
+  basicValue.value = data.basic ?? 0;
+  seniorValue.value = data.senior ?? 0;
+}
+
 restoreFromLocalStorage();
 applicantForm.addEventListener("input", updateResult);
 updateResult();
+
+window.addEventListener('ticketDataChanged', (event) => {
+  const data = event.detail;
+  restoreFromLocalStorageData(data);
+  updateResult();
+});
 
