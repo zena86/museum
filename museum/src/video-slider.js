@@ -100,12 +100,22 @@ function onPlayerStateChange(event) {
   if (event.data === YT.PlayerState.PLAYING) {
 
     players.forEach((p, index) => {
-      if (index !== playerIndex && p.getPlayerState() === YT.PlayerState.PLAYING) {
-        p.pauseVideo();
+      if (p && typeof p.getPlayerState === 'function' && index !== playerIndex) {
+        if (p.getPlayerState() === YT.PlayerState.PLAYING) {
+          p.pauseVideo();
+        }
       }
     });
   }
-}
+};
 
-onYouTubeIframeAPIReady();
+(function loadYouTubeAPI() {
+  if (window.YT && window.YT.Player) {
+    window.onYouTubeIframeAPIReady();
+  } else {
+    const tag = document.createElement('script');
+    tag.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(tag);
+  }
+})();
 

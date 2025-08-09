@@ -9,8 +9,6 @@ function serializeForm(formNode) {
 
       return { name, value, isChecked }
     })
-
-  console.log(data)
 }
 
 function handleFormSubmit(e) {
@@ -19,7 +17,6 @@ function handleFormSubmit(e) {
   updateResult();
 
   const data = serializeForm(applicantForm);
-  // console.log(data);
 }
 
 const applicantForm = document.getElementById('tickets-form');
@@ -56,7 +53,6 @@ function updateResult() {
   const basic = basicValue.valueAsNumber;
   const senior = seniorValue.valueAsNumber;
   total.value = basic*price + senior*(price/2);
-  //const sum = total.value;
 
   localStorage.setItem('ticketData', JSON.stringify({
     type: checkedType,
@@ -77,13 +73,11 @@ function restoreFromLocalStorage() {
 
   const data = JSON.parse(saved);
 
-  // Восстанавливаем тип билета
   const selectedRadio = Array.from(radios).find(r => r.value === data.type);
   if (selectedRadio) {
     selectedRadio.checked = true;
   }
 
-  // Восстанавливаем количество
   basicValue.value = data.basic;
   seniorValue.value = data.senior;
 }
