@@ -60,15 +60,8 @@ if (supportsVideo) {
       video.addEventListener("ended", updatePlayPauseUI);
       updatePlayPauseUI();
 
-      video.addEventListener("timeupdate", () => {
-        if (isSeeking) return;
-
-        const percent = (video.currentTime / video.duration) * 100;
-        progress.value = percent;
-        progress.setAttribute("style", `--progress-percent: ${percent}%`);
-      });
-
-      progress.addEventListener("click", (e) => {
+      function seekVideoByEvent(e) {
+        console.log("seekVideoByEvent");
         const rect = progress.getBoundingClientRect();
         const thumb = window
           .getComputedStyle(video)
@@ -78,8 +71,82 @@ if (supportsVideo) {
         const correctedX = ((percent1 * 2 - 1) * thumbSize) / 2;
         const percent2 = (e.clientX + correctedX - rect.left) / rect.width;
         const timePosition = video.duration * percent2;
+        console.log(`timePosition ${timePosition}`);
         video.currentTime = timePosition;
+      }
+
+      video.addEventListener("timeupdate", () => {
+        if (isSeeking) return;
+
+        const percent = (video.currentTime / video.duration) * 100;
+        progress.value = percent;
+        progress.setAttribute("style", `--progress-percent: ${percent}%`);
       });
+
+      progress.addEventListener("click", (e) => {
+        seekVideoByEvent(e);
+        // const rect = progress.getBoundingClientRect();
+        // const thumb = window
+        //   .getComputedStyle(video)
+        //   .getPropertyValue("--thumb");
+        // const thumbSize = Number.parseInt(thumb);
+        // const percent1 = (e.clientX - rect.left) / rect.width;
+        // const correctedX = ((percent1 * 2 - 1) * thumbSize) / 2;
+        // const percent2 = (e.clientX + correctedX - rect.left) / rect.width;
+        // const timePosition = video.duration * percent2;
+        // video.currentTime = timePosition;
+      });
+
+      progress.addEventListener("pointerdown", (e) => {
+        isSeeking = true;
+        seekVideoByEvent(e);
+      });
+
+      document.addEventListener("pointermove", (e) => {
+        if (isSeeking) {
+          seekVideoByEvent(e);
+        }
+      });
+
+      document.addEventListener("pointerup", (e) => {
+        if (isSeeking) {
+          isSeeking = false;
+          seekVideoByEvent(e);
+        }
+      });
+
+      // progress.addEventListener("mousedown", () => {
+      //   isSeeking = true;
+      // });
+
+      // document.addEventListener("mouseup", () => {
+      //   if (isSeeking) {
+      //     isSeeking = false;
+      //   }
+      // });
+
+      progress.addEventListener("mousedown", (e) => {
+        isSeeking = true;
+        seekVideoByEvent(e);
+      });
+
+      document.addEventListener("mousemove", (e) => {
+        if (isSeeking) {
+          seekVideoByEvent(e);
+        }
+      });
+
+      document.addEventListener("mouseup", (e) => {
+        if (isSeeking) {
+          isSeeking = false;
+          seekVideoByEvent(e);
+        }
+      });
+
+      function updateMuteUI() {
+        iconSoundOn.style.display = video.muted ? "none" : "block";
+        iconSoundOff.style.display = video.muted ? "block" : "none";
+      }
 
       mute.addEventListener("click", () => {
         video.muted = !video.muted;
@@ -97,17 +164,15 @@ if (supportsVideo) {
         updateMuteUI();
       });
 
-      function updateMuteUI() {
-        iconSoundOn.style.display = video.muted ? "none" : "block";
-        iconSoundOff.style.display = video.muted ? "block" : "none";
-      }
-
       volumeRange.addEventListener("input", (e) => {
         video.volume = e.target.value / 100;
         video.muted = e.target.value < 0.01;
         updateMuteUI();
         volumeRange.setAttribute("style", `--loud-percent: ${e.target.value}%`);
       });
+
+      video.addEventListener("volumechange", updateMuteUI);
+      updateMuteUI();
 
       function updateFullscreenUI() {
         if (document.fullscreenElement) {
@@ -118,11 +183,6 @@ if (supportsVideo) {
           iconFullscreenExit.style.display = "none";
         }
       }
-
-      fullscreen.addEventListener("click", () => {
-        handleFullscreen();
-        updateFullscreenUI();
-      });
 
       function handleFullscreen() {
         const isInFullscreen = document.fullscreenElement != null;
@@ -144,6 +204,11 @@ if (supportsVideo) {
         }
       }
 
+      fullscreen.addEventListener("click", () => {
+        handleFullscreen();
+        updateFullscreenUI();
+      });
+
       function setFullscreenData(state) {
         videoContainer.setAttribute("data-fullscreen", !!state);
       }
@@ -151,16 +216,6 @@ if (supportsVideo) {
       document.addEventListener("fullscreenchange", () => {
         setFullscreenData(!!document.fullscreenElement);
         updateFullscreenUI();
-      });
-
-      progress.addEventListener("mousedown", () => {
-        isSeeking = true;
-      });
-
-      document.addEventListener("mouseup", () => {
-        if (isSeeking) {
-          isSeeking = false;
-        }
       });
     });
 
@@ -204,6 +259,20 @@ if (supportsVideo) {
       if (e.code === "KeyM") {
         e.preventDefault();
         video.muted = !video.muted;
+      }
+
+      if (e.code === "KeyF") {
+        e.preventDefault();
+        const currentContainer = video.closest(".video-container");
+        if (!currentContainer) return;
+
+        const isInFullscreen = document.fullscreenElement != null;
+
+        if (isInFullscreen) {
+          document.exitFullscreen();
+        } else {
+          currentContainer.requestFullscreen();
+        }
       }
 
       if (e.shiftKey && e.code === "Comma") {
