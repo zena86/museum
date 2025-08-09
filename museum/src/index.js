@@ -34,6 +34,7 @@ import './gallery.js';
 import './popup.js';
 import './validation.js';
 import './popup-form.js';
+import './tickets-change.js';
 
 
 // console.log(`
