@@ -103,6 +103,16 @@ fieldset.entry {
   }
 }
 
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.otput-icon {
+  margin-right: 10px;
+}
+
 .output__title {
   font-family: "Roboto", sans-serif;
   color: #272727;
@@ -124,9 +134,14 @@ fieldset.entry {
   display: inline-block;
   background-color: var(--bg);
   color: #fff;
-  border-radius: 2px;
-  padding: 1px 7px;
-  margin-bottom: 7px;
+  border-radius: 5px;
+  padding: 0 10px;
+  margin-right: 7px;
+  font-size: 18px;
+}
+
+.output__entry {
+  padding-bottom: 5px;
 }
 
 .output__total {
@@ -141,6 +156,14 @@ fieldset.entry {
   & .total-label {
     font-weight: 400;
   }
+}
+
+.output__total {
+  padding-top: 5px;
+}
+
+.popup__cards {
+  margin-bottom: 25px;
 }
 
 .popup__when {
@@ -244,12 +267,14 @@ input::-moz-placeholder {
   font-weight: 400px;
   color: var(--bg);
 }
+
 input:-ms-input-placeholder {
   font-family: "Roboto", sans-serif;
   font-size: 18px;
   font-weight: 400px;
   color: var(--bg);
 }
+
 input::placeholder {
   font-family: "Roboto", sans-serif;
   font-size: 18px;
@@ -345,4 +370,5 @@ input[type="date"]::-moz-focus-inner {
   padding: 10px 85px;
   display: block;
   margin: 10px 0 0 auto;
+  font-size: 18px;
 }
