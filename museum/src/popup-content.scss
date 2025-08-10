@@ -1,5 +1,13 @@
 .popup__content {
+  max-height: 90vh;
+  overflow-y: auto;
   padding: 70px;
+
+  @media(max-width: 1440px) {
+    width: 98%;
+    max-width: 98%;
+    padding: 0 20px 0 20px;
+  }
 
     & ul {
       margin-bottom: 15px;
@@ -31,10 +39,16 @@
 .popup__body {
   display: flex;
   justify-content: center;
+  max-width: 970px;
+  margin: 0 auto;
   gap: 40px;
 
+  @media(max-width: 1023px) {
+    flex-wrap: wrap;
+  }
+
   & .popup__section.left {
-    max-width: 400px;
+    width: 400px;
     flex-grow: 1;
   }
 
@@ -43,6 +57,14 @@
     max-width: 530px;
     border: 1px solid var(--bg);
     padding: 25px 30px;
+
+    @media(max-width: 1440px) {
+      max-width: 100%;
+    }
+
+    @media(max-width: 768px) {
+      padding: 25px 15px;
+    }
 
     & fieldset {
       width: 100%;
@@ -67,6 +89,7 @@ fieldset.entry {
     &::after {
       bottom: -5px;
       height: 2px;
+      top: 30px;
     }
   }
 }
@@ -80,6 +103,10 @@ fieldset.entry {
   color: var(--accent-active);
   text-transform: uppercase;
   margin-bottom: 15px;
+
+  @media(max-width: 600px) {
+    font-size: 32px;
+  }
 
   &::before {
     content: url("assets/svg/popup-logo.svg");
@@ -95,6 +122,10 @@ fieldset.entry {
   color: var(--accent);
   margin-bottom: 70px;
 
+  @media(max-width: 600px) {
+    margin-bottom: 40px;
+  }
+
   &.underline-title {
 
     &::after {
@@ -107,6 +138,20 @@ fieldset.entry {
   display: flex;
   justify-content: space-between;
   margin-bottom: 5px;
+}
+
+.popup__pic {
+
+  & img {
+
+    @media(max-width: 600px) {
+      max-width: 120px;
+    }
+
+    @media(max-width: 360px) {
+      max-width: 80px;
+    }
+  }
 }
 
 .otput-icon {
@@ -170,12 +215,24 @@ fieldset.entry {
   display: flex;
   width: 100%;
 
+  @media(max-width: 600px) {
+    flex-direction: column;
+  }
+
   & .field {
     flex-basis: 50%;
+
+    @media(max-width: 600px) {
+      flex-basis: 100%;
+    }
   }
 
   & .field:first-child {
     margin-right: 20px;
+
+    @media(max-width: 600px) {
+      margin-right: 0;
+    }
   }
 }
 
@@ -201,7 +258,6 @@ fieldset.entry {
 }
 
 .field {
-  margin-bottom: 20px;
   position: relative;
 
   & input, & select {
@@ -363,6 +419,16 @@ input[type="date"]::-moz-focus-inner {
   background-position: right 10px center;
   background-size: 15px 20px;
   cursor: pointer;
+}
+
+.popup__cards {
+
+  & img {
+
+    @media(max-width: 768px) {
+      max-width: 80%;
+    }
+  }
 }
 
 .popup-btn.btn.primary {
