@@ -1,5 +1,4 @@
 .popup__content {
-  border: 1px solid red;
   padding: 70px;
 
     & ul {
@@ -32,11 +31,11 @@
 .popup__body {
   display: flex;
   justify-content: center;
-  border: 1px solid blue;
+  gap: 40px;
 
   & .popup__section.left {
     max-width: 400px;
-    margin-right: 40px;
+    flex-grow: 1;
   }
 
   & .popup__section.right {
@@ -51,13 +50,43 @@
   }
 }
 
+fieldset.entry {
+  border: 1px solid var(--bg);
+  padding: 10px 15px;
+}
+
+.legend {
+  font-family: "Forum", serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--accent-active);
+  margin-bottom: 25px;
+
+  &.underline-title {
+
+    &::after {
+      bottom: -5px;
+      height: 2px;
+    }
+  }
+}
+
 .popup__title {
+  position: relative;
+  padding-top: 41px;
   font-family: "Forum", serif;
   font-size: 50px;
   font-weight: 400;
   color: var(--accent-active);
   text-transform: uppercase;
   margin-bottom: 15px;
+
+  &::before {
+    content: url("assets/svg/popup-logo.svg");
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
 }
 
 .popup__subtitle {
@@ -114,8 +143,201 @@
   }
 }
 
+.popup__when {
+  display: flex;
+  width: 100%;
+
+  & .field {
+    flex-basis: 50%;
+  }
+
+  & .field:first-child {
+    margin-right: 20px;
+  }
+}
+
 .form-group {
   margin-bottom: 20px;
+}
+
+.form-group > label {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+
+.entry > .form-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.field {
+  margin-bottom: 20px;
+  position: relative;
+
+  & input, & select {
+    border: none;
+    background: none;
+    outline: none;
+    box-shadow: none;
+    height: 45px;
+    width: 100%;
+    padding-left: 40px;
+    border: 1px solid var(--bg);
+  }
+}
+
+.field__icon {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+}
+
+.entry .amount-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 110px;
+  height: 25px;
+  border: 2px solid #000;
+
+  & button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg);
+    color: #fff;
+  }
+}
+
+.entry .number {
+  all: unset;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  max-width: 50px;
+}
+
+input::-webkit-input-placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+
+input::-moz-placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+input:-ms-input-placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+input::placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+
+select, option {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400px;
+  color: var(--bg);
+}
+
+input[type="date"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--bg);
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+  position: relative;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+}
+
+input[type="date"]::before {
+  content: "Date";
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--bg);
+  pointer-events: none;
+}
+
+input[type="date"]:focus::before,
+input[type="date"]:valid::before {
+  content: "";
+}
+
+input[type="date"]::-webkit-datetime-edit {
+  padding-left: 30px;
+}
+input[type="date"]::-moz-datetime-edit {
+  padding-left: 30px;
+}
+
+input[type="date"]:not(:valid)::-webkit-datetime-edit {
+  color: transparent;
+}
+input[type="date"]:not(:valid)::-moz-datetime-edit {
+  color: transparent;
+}
+
+input[type="date"]:valid::-webkit-datetime-edit,
+input[type="date"]:valid::-moz-datetime-edit {
+  color: inherit;
+}
+
+input[type="date"]::-moz-focus-inner {
+  border: 0;
+}
+
+.field select, .field input[type="date"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding-right: 30px;
+  background-image: url("assets/svg/cog.svg"); /* Ваша иконка */
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 15px 20px;
+  cursor: pointer;
 }
 
 .popup-btn.btn.primary {
