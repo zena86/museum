@@ -10,7 +10,7 @@
   transition: opacity 0.3s ease, height 0.3s ease, margin-top 0.3s ease;
 
   &.active {
-    height: 1.2em;
+    height: auto;
     opacity: 1;
     visibility: visible;
     margin-top: 0.25rem;

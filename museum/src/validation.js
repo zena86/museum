@@ -49,7 +49,7 @@ function validatePhone() {
 
   if (!regex.test(value) || digitsOnly.length > 10) {
     inputPhone.classList.add('error');
-    phoneError.textContent = 'Phone number must contain up to 10 digits, optionally separated by spaces or hyphens in groups of 2 or 3.';
+    phoneError.textContent = 'Phone number must contain up to 10 digits, optionally separated by spaces or hyphens in groups of 2 or 3';
     phoneError.classList.add('active');
     return false;
   } else {
