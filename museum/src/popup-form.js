@@ -113,7 +113,7 @@ document.getElementById('input-basic').addEventListener('input', updateDataAndOv
 document.getElementById('input-senior').addEventListener('input', updateDataAndOverview);
 document.getElementById('input-type').addEventListener('change', updateDataAndOverview);
 
-document.querySelectorAll('.amount-btn').forEach(button => {
+document.querySelectorAll('.amount-button').forEach(button => {
   button.addEventListener('click', () => {
     setTimeout(updateDataAndOverview, 0);
   });
